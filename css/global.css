@@ -5,7 +5,8 @@
     --accent-color: #FF6B6B;
     --light-color: #f8f9fa;
     --dark-color: #212529;
-    --gradient: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    --red-color : #FF0000;
+    --gradient: linear-gradient(135deg, var(--red-color) 0%, var(--red-color) 100%);
 }
 
 body {
@@ -31,7 +32,7 @@ body {
 .navbar-brand {
     font-weight: 700;
     font-size: 1.5rem;
-    color: var(--primary-color) !important;
+    color: var(--red-color) !important;
 }
 
 .nav-link {
@@ -48,7 +49,7 @@ body {
     height: 2px;
     bottom: 0;
     left: 0;
-    background-color: var(--primary-color);
+    background-color: var(--red-color);
     transition: width 0.3s ease;
 }
 
@@ -70,10 +71,10 @@ body {
     padding: 8px 20px;
     border-radius: 8px;
     background-color: rgba(67, 97, 238, 0.1);
-    color: var(--primary-color) !important;
+    color: var(--red-color) !important;
     font-weight: 500;
     transition: all 0.3s ease;
-    border: 2px solid var(--primary-color);
+    border: 2px solid var(--red-color);
 }
 
 .pelayanan-box:hover {
@@ -225,7 +226,7 @@ footer::before {
 
 /* Button */
 .btn-primary {
-    background: var(--primary-color);
+    background: var(--red-color);
     border: none;
     padding: 10px 25px;
     border-radius: 50px;
@@ -235,14 +236,14 @@ footer::before {
 }
 
 .btn-primary:hover {
-    background: var(--secondary-color);
+    background: var(--red-color);
     transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(67, 97, 238, 0.4);
 }
 
 .btn-outline-primary {
-    border: 2px solid var(--primary-color);
-    color: var(--primary-color);
+    border: 2px solid var(--red-color);
+    color: var(--red-color);
     background: transparent;
     padding: 8px 20px;
     border-radius: 50px;
@@ -251,7 +252,7 @@ footer::before {
 }
 
 .btn-outline-primary:hover {
-    background: var(--primary-color);
+    background: var(--red-color);
     color: white;
     transform: translateY(-3px);
     box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3);
@@ -322,7 +323,7 @@ footer::before {
     border: none;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     background: white;
-    border-top: 5px solid var(--primary-color);
+    border-top: 5px solid var(--red-color);
 }
 
 .dropdown-mega>.dropdown-toggle::after {
@@ -336,8 +337,8 @@ footer::before {
 
 .mega-menu-title {
     font-weight: 600;
-    color: var(--primary-color);
-    border-bottom: 2px solid var(--primary-color);
+    color: var(--red-color);
+    border-bottom: 2px solid var(--red-color);
     padding-bottom: 10px;
     margin-bottom: 15px;
     font-size: 1.1rem;
@@ -361,14 +362,14 @@ footer::before {
 }
 
 .mega-menu-list a:hover {
-    color: var(--primary-color);
+    color: var(--red-color);
     background-color: lightblue;
     padding-left: 5px;
 }
 
 .mega-menu-list a i {
     margin-right: 8px;
-    color: var(--primary-color);
+    color: var(--red-color);
     width: 20px;
     text-align: center;
 }
@@ -412,7 +413,7 @@ footer::before {
         justify-content: space-between;
         align-items: center;
         padding: 10px 15px;
-        background: var(--primary-color);
+        background: var(--red-color);
         color: white;
         position: sticky;
         top: 0;
