@@ -96,7 +96,7 @@
 
 /* Agenda */
 .agenda-item {
-    border-left: 4px solid var(--primary-color);
+    border-left: 4px solid var(--red-color);
     padding-left: 15px;
     margin-bottom: 15px;
     transition: all 0.3s ease;
@@ -140,7 +140,7 @@
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: var(--primary-color);
+    background-color: var(--red-color);
     color: white;
     padding: 5px 10px;
     border-radius: 20px;
