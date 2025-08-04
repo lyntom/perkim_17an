@@ -15,7 +15,29 @@
     background: white;
     color: white;
 }
+/* new */
+.pejabat-background {
+    background-image: url('/images/bg2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    position: relative;
+    overflow: hidden;
+}
 
+.pejabat-background::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.pejabat-background > .row {
+    position: relative;
+    z-index: 1;
+}
 /* Pejabat Card */
 .pejabat-card {
     border: none;
