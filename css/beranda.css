@@ -17,14 +17,7 @@
 }
 /* new */
 .pejabat-background {
-    background-image: url('/images/bg2.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-    position: relative;
-    overflow: hidden;
+    background-image: url('/images/bg4.png');
 }
 
 .pejabat-background::before {
