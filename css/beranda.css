@@ -17,7 +17,7 @@
 }
 /* new */
 .pejabat-background {
-    background-image: url('/images/bg8.png');
+    background-image: url('/images/BG\ PEJABAT.png');
 }
 
 .pejabat-background::before {
@@ -29,7 +29,7 @@
 
 .pejabat-background > .row {
     position: relative;
-    z-index: 1;
+    z-index: 3;
 }
 /* Pejabat Card */
 .pejabat-card {
