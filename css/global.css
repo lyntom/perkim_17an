@@ -177,13 +177,22 @@ body {
     padding: 15px 20px;
 }
 
-/* svg */
-.footer-flag {
-    width: 100%;
-    margin-bottom: 70px;
+/* footer background */
+
+.footer-background {
+    background-image: url('/images/bg10.png');
 }
-.footer-flag svg {
-    display: block;
+.footer-background::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: rgba(231, 230, 230, 0.5);
+    width: 100%;
+}
+.pejabat-background > .row {
+    position: relative;
+    z-index: 3;
 }
 
 /* Footer */
@@ -191,6 +200,7 @@ footer {
     background: var(--dark-color);
     color: white;
     position: relative;
+    padding: 10px 0;
 }
 
 footer::before {
