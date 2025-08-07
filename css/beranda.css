@@ -1,3 +1,22 @@
+.hiasan-svg-full {
+    position: absolute;
+    z-index: 1;
+    width: 100vw;
+    height: auto;
+
+}
+
+.hiasan-img-full {
+    width: 100vw;
+    height: auto;
+    margin-left: -400px;
+    size: cover;
+    margin-top: -300px;
+
+   
+    
+}
+
 /* Video Section */
 .video-section {
     position: relative;
@@ -18,6 +37,9 @@
 /* new */
 .pejabat-background {
     background-image: url('/images/bg11.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
 }
 
 .pejabat-background::before {
