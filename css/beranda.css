@@ -1,11 +1,113 @@
-.svg-bg {
+/* Konten Floating */
+.floating-ad {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background: var(--gradient-transparent);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    z-index: 1000;
+    color: white;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.floating-ad::before {
+    content: "";
     position: absolute;
-    width: 100vw;
-    height: auto;
-    left: 50%;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(135deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transform: rotate(45deg);
+    transition: all 0.5s ease;
+    z-index: -1;
+}
+
+.floating-ad:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.floating-ad:hover::before {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.close-btn:hover {
+    transform: scale(1.2);
+}
+
+.ad-content {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ad-logo {
+    width: 100%;
     object-fit: cover;
-    transform: translate(-50%, -50%);
-    object-position: center;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+    border-radius: 5px;
+}
+
+.drop-shadow {
+    filter: drop-shadow(0 0 1px white) drop-shadow(0 0 0 white) drop-shadow(0 0 3px white);
+}
+
+.ad-link {
+    display: block;
+    background: var(--secondary-color);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.ad-link:hover {
+    background: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    color: white;
+    text-decoration: none;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-slide-in {
+    animation: slideIn 0.5s ease forwards;
 }
 
 /* Video Section */
@@ -24,24 +126,6 @@
     padding: 80px 0;
     background: white;
     color: white;
-}
-
-.pejabat-background {
-    background-image: url('/images/bg11.png');
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-
-.pejabat-background::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-}
-
-.pejabat-background>.row {
-    position: relative;
-    z-index: 3;
 }
 
 /* Pejabat Card */
@@ -77,7 +161,7 @@
     align-items: center;
     text-align: center;
     padding: 1.5rem;
-    background: linear-gradient(to right, var(--red-color), var(--red-color));
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
     color: white;
 }
 
@@ -115,18 +199,16 @@
 .carousel-control-next {
     width: 50px;
     height: 50px;
-    background: var(--red-color);
+    background: rgba(255, 255, 255, 0.2);
     border-radius: 50%;
     top: 50%;
     transform: translateY(-50%);
     backdrop-filter: blur(5px);
-    margin-left: 20px;
-    margin-right: 20px;
 }
 
 /* Agenda */
 .agenda-item {
-    border-left: 4px solid var(--red-color);
+    border-left: 4px solid var(--primary-color);
     padding-left: 15px;
     margin-bottom: 15px;
     transition: all 0.3s ease;
@@ -170,7 +252,7 @@
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: var(--red-color);
+    background-color: var(--primary-color);
     color: white;
     padding: 5px 10px;
     border-radius: 20px;
@@ -199,13 +281,6 @@
     align-items: center;
 }
 
-.department-card:hover .btn-outline-primary {
-    background: white !important;
-    color: var(--red-color) !important;
-    border-color: var(--light-color) !important;
-    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.338);
-}
-
 .department-card img {
     height: 70px;
     /* Tinggi tetap */
@@ -227,15 +302,12 @@
 
 .department-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(255, 0, 0, 0.548);
-    background: var(--red-color);
-    color: red;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    background: var(--gradient);
+    color: white;
 }
 
-.department-card:hover h5 {
-    color: white !important;
-}
-
+.department-card:hover h5,
 .department-card:hover a {
     color: white !important;
 }
@@ -326,8 +398,11 @@
 }
 
 @media (max-width: 576px) {
-    .svg-bg {
-        top: -100px;
+    .floating-ad {
+        width: 90%;
+        right: 5%;
+        left: 5%;
+        bottom: 10px;
     }
 }
 
@@ -339,9 +414,5 @@
     .carousel-caption {
         bottom: 20px;
         padding: 15px;
-    }
-
-    .svg-bg {
-        top: -50px;
     }
 }

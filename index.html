@@ -5,38 +5,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="Content-Security-Policy"
+        content="script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://www.youtube.com https://s.ytimg.com https://*.userway.org;
+               frame-src https://www.youtube.com https://www.google.com https://maps.google.com https://*.userway.org https://drive.google.com https://docs.google.com;">
     <title>    Beranda
  | Disperkim Samarinda</title>
     <meta name="description" content="Website Resmi Dinas Perkim Samarinda">
     <meta name="keywords"
         content="Dinas Perumahan Dan Kawasan Permukiman Kota Samarinda, Dinas Perkim Kota Samarinda, Perkim Samarinda, perkim samarinda, disperkim samarinda, Perkim, perkim, Disperkim, disperkim, Silaju Perkim, silaju, silaju perkim">
     <!-- Bootstrap -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/bootstrap5.2.3/bootstrap.min.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/bootstrap5.2.3/bootstrap.min.css">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/fontawesome/css/fontawesome.min.css">
     <!-- AOS -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/aos/aos.css">
-    <!-- Custom -->
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/aos/aos.css">
+
+    <!-- Modifikasi File CSS ini -->
     <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/beranda.css">
+
     <!-- Slick -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/slick/slick.css">
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/slick/slick-theme.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/slick/slick.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/slick/slick-theme.css">
     <!-- FancyBox -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/fancybox/fancybox.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/fancybox/fancybox.css">
     <!-- Notiflix -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/notiflix/notiflix.min.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/notiflix/notiflix.min.css">
     <!-- DataTables -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/datatables/datatables.min.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/datatables/datatables.min.css">
     <!-- FullCalendar -->
-    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/public/css/fullcalendar/main.min.css">
+    <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/fullcalendar/main.min.css">
     <!-- Favicon -->
-    <link rel="icon" href="https://perkim.samarindakota.go.id/public/files/250616111725-favicon.png">
+    <link rel="icon" href="https://perkim.samarindakota.go.id/files/250616111725-favicon.png">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
-	<!-- Beranda -->
-    <link rel="stylesheet" href="css/beranda.css">
     <meta name="google-site-verification" content="xKRK3F-mBKBLYqn-4sWqSoRjPDObxgAt0j-ON3nIZXU" />
     <meta name="og:url" content="https://perkim.samarindakota.go.id" />
     <meta name="og:title" content="Dinas Perumahan dan Kawasan Permukiman Kota Samarinda" />
@@ -47,11 +51,10 @@
 <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-xl navbar-light fixed-top">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="https://perkim.samarindakota.go.id">
-            <img src="images/hut80.png" alt="Logo" width="50px"  height="50px">
-            <img src="https://perkim.samarindakota.go.id/public/files/250616111725-favicon.png" alt="Logo" width="45px" height="45px">
-            <span>Disperkim Samarinda</span>
+    <div class="container-fluid me-2 ms-2">
+        <a class="navbar-brand d-none d-md-flex" href="https://perkim.samarindakota.go.id" id="disperkim">
+            <img src="https://perkim.samarindakota.go.id/files/250616111725-favicon.png" alt="Logo" width="50px">
+            <span class="mt-1">Disperkim Samarinda</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
             aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -74,22 +77,24 @@
                             <div class="row">
                                 <div class="col-12 mega-menu-col">
                                     <ul class="mega-menu-list">
-                                        <li><a href="https://perkim.samarindakota.go.id/profil/selayang-pandang" id="selayang_pandang"><i
-                                                    class="fas fa-chevron-right"></i>
-                                                Selayang
-                                                Pandang</a></li>
+                                        <li><a href="https://perkim.samarindakota.go.id/profil/sejarah" id="sejarah"><i
+                                                    class="fas fa-chevron-right"></i> Sejarah</a>
+                                        </li>
                                         <li><a href="https://perkim.samarindakota.go.id/profil/visi-misi" id="visi_misi_program"><i
                                                     class="fas fa-chevron-right"></i> Visi Misi & Program</a>
                                         </li>
-                                        <li><a href="https://perkim.samarindakota.go.id/profil/tugas-fungsi" id="tupoksi_fungsi"><i
+                                        <li><a href="https://perkim.samarindakota.go.id/profil/tugas-fungsi" id="ruang_lingkup"><i
                                                     class="fas fa-chevron-right"></i>
-                                                Tugas Pokok
+                                                Ruang Lingkup, Tugas Pokok
                                                 &
                                                 Fungsi</a></li>
                                         <li><a href="https://perkim.samarindakota.go.id/profil/profi-pejabat" id="profil_pejabat"><i
                                                     class="fas fa-chevron-right"></i>
                                                 Profil
                                                 Pejabat</a></li>
+                                        <li><a href="https://perkim.samarindakota.go.id/profil/struktur-organisasi-dinas"
+                                                id="struktur_organisasi_dinas"><i class="fas fa-chevron-right"></i>
+                                                Struktur Organisasi Dinas</a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -109,22 +114,22 @@
                                     <ul class="mega-menu-list">
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/bidang/4825cec2-8bb4-4dd5-a633-d6342251eb13"
-                                                     id="sekretariat" 
-                                                    ><i
+                                                     id="sekretariat"
+                                                ><i
                                                         class="fas fa-chevron-right"></i>
                                                     Sekretariat</a>
                                             </li>
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/bidang/53bf8357-ab87-4378-ab50-33e75b653660"
-                                                     id="perumahan" 
-                                                    ><i
+                                                     id="perumahan"
+                                                ><i
                                                         class="fas fa-chevron-right"></i>
                                                     Perumahan</a>
                                             </li>
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/bidang/e217730c-3096-4237-a06e-10957ac6a529"
                                                     id="kawasan_permukiman"
-                                                    ><i
+                                                ><i
                                                         class="fas fa-chevron-right"></i>
                                                     Kawasan Permukiman</a>
                                             </li>
@@ -153,10 +158,6 @@
                                     <h5 class="mega-menu-title"><i class="fas fa-circle-info me-2"></i>PPID
                                         Pelaksana</h5>
                                     <ul class="mega-menu-list">
-                                        <li><a href="https://perkim.samarindakota.go.id/ppid/alamat" id="alamat"><i
-                                                    class="fas fa-chevron-right"></i>
-                                                Alamat</a>
-                                        </li>
                                         <li><a href="https://perkim.samarindakota.go.id/ppid/visi-misi" id="visi_misi"><i
                                                     class="fas fa-chevron-right"></i>
                                                 Visi Misi</a>
@@ -166,9 +167,10 @@
                                                 Tugas &
                                                 Fungsi</a>
                                         </li>
-                                        <li><a href="https://perkim.samarindakota.go.id/ppid/struktur-organisasi"
-                                                id="struktur_organisasi"><i class="fas fa-chevron-right"></i> Struktur
-                                                Organisasi</a></li>
+                                        <li><a href="https://perkim.samarindakota.go.id/ppid/struktur-organisasi-ppid"
+                                                id="struktur_organisasi_ppid"><i class="fas fa-chevron-right"></i>
+                                                Struktur
+                                                Organisasi PPID</a></li>
                                         <li><a href="https://perkim.samarindakota.go.id/ppid/dasar-hukum-ppid" id="dasar_hukum"><i
                                                     class="fas fa-chevron-right"></i> Dasar Hukum
                                                 PPID</a></li>
@@ -180,6 +182,16 @@
                                                 id="waktu_pelayanan"><i class="fas fa-chevron-right"></i>
                                                 Waktu
                                                 Pelayanan Informasi</a></li>
+                                    </ul>
+
+                                    <ul class="mega-menu-list mt-5">
+                                        <h5 class="mega-menu-title"><i class="fas fa-mobile-screen me-1"></i> PPID
+                                            Mobile
+                                        </h5>
+                                        <li><a href="https://perkim.samarindakota.go.id/ppid_mobile" id="ppid_disperkim_samarinda_mobile"
+                                                target="_blank"><i class="fas fa-chevron-right"></i> PPID Disperkim
+                                                Samarinda Mobile</a>
+                                        </li>
                                     </ul>
                                 </div>
                                 <div class="col-lg-4 col-md-8 mega-menu-col">
@@ -198,6 +210,15 @@
                                         <li><a href="https://perkim.samarindakota.go.id/ppid/sop-penetapan-dan-pemuktahiran-dip"
                                                 id="sop_penetapan"><i class="fas fa-chevron-right"></i> SOP Penetapan
                                                 dan Pemuktahiran DIP</a>
+                                        </li>
+                                        <li><a href="https://perkim.samarindakota.go.id/ppid/sop-uji-konsekuensi"
+                                                id="sop_uji_konsekuensi"><i class="fas fa-chevron-right"></i> SOP Uji
+                                                Konsekuensi</a>
+                                        </li>
+                                        <li><a href="https://perkim.samarindakota.go.id/ppid/sop-pengajuan-keberatan"
+                                                id="sop_pengajuan_keberatan"><i class="fas fa-chevron-right"></i> SOP
+                                                Pengajuan Keberatan
+                                            </a>
                                         </li>
                                         <li><a href="https://perkim.samarindakota.go.id/ppid/tata-cara-permohonan-informasi"
                                                 id="tata_cara_permohonan"><i class="fas fa-chevron-right"></i> Tata
@@ -238,31 +259,38 @@
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/ppid/9ac7b05b-dd31-4886-8f67-8ac7a1fa6bb0"
                                                      id="informasi_setiap_saat"
-                                                    ><i
+                                                ><i
                                                         class="fas fa-chevron-right"></i>
                                                     Informasi Setiap Saat</a>
                                             </li>
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/ppid/ccde8ff9-b8b4-4d2f-81e7-4fcdaa579672"
                                                      id="informasi_berkala"
-                                                    ><i
+                                                ><i
                                                         class="fas fa-chevron-right"></i>
                                                     Informasi Berkala</a>
                                             </li>
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/ppid/1eefd7e1-4287-46bf-907c-2e0ce1bcd955"
                                                      id="informasi_serta_merta"
-                                                    ><i
+                                                ><i
                                                         class="fas fa-chevron-right"></i>
                                                     Informasi Serta Merta</a>
                                             </li>
                                                                                     <li>
-                                                <a href="https://perkim.samarindakota.go.id/ppid/587310cd-822b-4c4a-a001-6d3159285a06" id="informasi_dikecualikan"><i class="fas fa-chevron-right"></i> Informasi Dikecualikan</a>
+                                                <a href="https://perkim.samarindakota.go.id/ppid/587310cd-822b-4c4a-a001-6d3159285a06"
+                                                     id="informasi_dikecualikan"
+                                                ><i
+                                                        class="fas fa-chevron-right"></i>
+                                                    Informasi Dikecualikan</a>
                                             </li>
                                                                                     <li>
-                                                <a href="https://perkim.samarindakota.go.id/ppid/fea57c69-1db4-409f-a2be-e87749fb219d" id="data_dinas" ><i class="fas fa-chevron-right"></i> Data Dinas</a>
+                                                <a href="https://perkim.samarindakota.go.id/ppid/fea57c69-1db4-409f-a2be-e87749fb219d"
+                                                     id="data_dinas" ><i
+                                                        class="fas fa-chevron-right"></i>
+                                                    Data Dinas</a>
                                             </li>
-                                    </ul>
+                                                                            </ul>
 
                                     <ul class="mega-menu-list mt-5">
                                         <h5 class="mega-menu-title"><i class="fas fa-file-alt me-2"></i> Formulir
@@ -352,6 +380,11 @@
                 </li>
 
                 <li class="nav-item">
+                    <a class="nav-link" href="https://perkim.samarindakota.go.id/kontak-kami" id="kontak_kami">
+                        Kontak Kami</a>
+                </li>
+
+                <li class="nav-item">
                     <a class="nav-link" href="https://perkim.samarindakota.go.id/skm" id="skm">SKM</a>
                 </li>
 
@@ -364,35 +397,35 @@
         </div>
     </div>
 </nav>
+
             <!-- Hero Section dengan Slideshow -->
         <div class="hero-section">
     <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-indicators">
-            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
-            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
-            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
-        </div>
+                            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0"
+                    class="active">
+                </button>
+                            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"
+                    class="">
+                </button>
+                    </div>
         <div class="carousel-inner">
                             <div class="carousel-item active">
-                    <img src="images/banner10.png" class="d-block w-100 carousel-img"
+                    <img src="https://perkim.samarindakota.go.id/files/banner_beranda/260410020236-3ec58712-8a84-456f-928a-260ea1a72b17.jpg" class="d-block w-100 carousel-img"
                         alt="Banner">
                 </div>
                             <div class="carousel-item ">
-                    <img src="images/index2.png" class="d-block w-100 carousel-img"
-                        alt="Banner">
-                </div>
-                            <div class="carousel-item ">
-                    <img src="images/banner12.png" class="d-block w-100 carousel-img"
+                    <img src="https://perkim.samarindakota.go.id/files/banner_beranda/260410020256-77312d98-d4ed-490b-b206-d489573bd7cd.jpg" class="d-block w-100 carousel-img"
                         alt="Banner">
                 </div>
                     </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-        </button>
-    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+            </div>
 </div>
     
     <!-- Konten -->
@@ -416,22 +449,41 @@
             </div>
         </div>
     </section>
+
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283.5 27.8" preserveAspectRatio="none">
+        <path fill="#f0f7fb"
+            d="M283.5,9.7s-7.3,4.3-14,4.6c-6.8.3-12.6,0-20.9-1.5-11.3-2-33.1-10.1-44.7-5.7s-12.1,4.6-18,7.4c-6.6,3.2-20,9.6-36.6,9.3-17.7-.3-49.8-16.6-63-15.8-1.4.1-6.6.8-10.5,2-3.8,1.2-9.4,3.8-17,4.7-3.2.4-8.3,1.1-14.2.9-1.5-.1-6.3-.4-12-1.6-5.7-1.2-11-3.1-15.8-3.7C6.5,9.2,0,10.8,0,10.8V0h283.5v9.7h0ZM260.8,11.3c-.7-1-2-.4-4.3-.4s-6.1-1.2-5.8-1.1c.3.1,3.1,1.5,6,1.9,3,.5,4.7.6,4.1-.4h0ZM242.4,8.6s-2.4-.2-5.6-.9c-3.2-.8-10.3-2.8-15.1-3.5-8.2-1.1-15.8,0-15.1,0s9.6-.6,17.6,1.1c3.3.7,9.3,2.2,12.4,2.7,3.3.6,5.8.5,5.8.5h0ZM185.2,8.5c1.7-.7-13.3,4.7-18.5,6.1-2.1.6-6.2,1.6-10,2-3.9.4-8.9.4-8.8.5,0,.2,5.8.8,11.2,0s5.2-1.1,7.6-1.6c3.8-.8,16.8-6.3,18.5-7ZM199.1,6.9c.2,0-.8-.4-4.8,1.1s-6.7,3.5-6.9,3.7c-.2.1,3.5-1.8,6.6-3,3-1.2,5-1.8,5.1-1.8h0ZM283,6c-.1,0-1.9,1.1-4.8,2.5-2.9,1.4-6.9,2.8-6.7,2.7.2,0,3.5-.6,7.4-2.5s4.2-2.8,4.1-2.7ZM31.3,11.6c.1-.2-1.9-.2-4.5-1.2s-5.4-1.6-7.8-2c-4-.8-11.7,0-11.3.2.3,0,8.2-.3,12.5.7,2.2.5,2.4.5,5.7,1.6s5.3,1,5.4.7ZM73,9.2c.4-.1,3.5-1.6,8.4-2.6,4.9-1.1,8.9-.5,8.9-.8s-1-.9-6.2-.3-11.5,3.8-11.1,3.7ZM71.6,6.7c.2,0,3.4-1.3,5.7-1.7,2.3-.3,1.9-.5,1.9-.6s-1.1-.2-2.7.2c-1.7.5-5.1,2-4.9,2.1ZM93.6,4.4c0,.2,3.5.8,5.6,1.8,2.1,1,1.8.6,1.9.5s-.8-.8-2.4-1.3c-1.6-.6-5.2-1.2-5.1-1ZM65.4,11.1c0,.3.3.5,1.9-.2s2.6-1.3,2.2-1.2-.9.4-2.5.8c-1.7.4-1.5.3-1.6.6ZM34.5,12.4c-.2,0,2.1.8,3.3.9,1.2.1,2,.1,2-.2s0-.5-1.6-.4-3.5-.3-3.7-.3ZM152.2,21.1c-.1.1-2.4-.3-7.5-.3s-13.6-2.4-17.2-3.5c-3.6-1.1,10,3.9,16.5,4.1s8.3-.4,8.2-.3Z" />
+        <path fill="#f0f7fb"
+            d="M269.6,18c-.1-.1-4.6.3-7.2,0-7.3-.7-17-3.2-16.6-2.9s13.7,3.1,17,3.3c4.9.4,6.9-.4,6.8-.4h0Z" />
+        <path fill="#f0f7fb" d="M227.4,9.8c-.2-.1-4.5-1-9.5-1.2s-12.7.6-12.3.5c.3-.1,5.9-1.8,13.3-1.2s8.7,2,8.5,1.9Z" />
+        <path fill="#f0f7fb" d="M204.5,12.9s1.4-.5,2.2-.6,1.4,0,1.4.2,0,.3-1.1.2c-1.2,0-2.4.3-2.5.2h0Z" />
+        <path fill="#f0f7fb"
+            d="M201,10.6c0-.1-4.4,1.2-6.3,2.2-1.9.9-6.2,3.1-6.1,3.1.1.1,4.2-1.6,6.3-2.6s6.1-2.6,6.1-2.7Z" />
+        <path fill="#f0f7fb"
+            d="M154.5,26.7c-.1-.1-4.6.3-7.2,0-7.3-.7-17-3.2-16.6-2.9.4.3,13.7,3.1,17,3.3,4.9.4,6.9-.3,6.8-.4Z" />
+        <path fill="#f0f7fb"
+            d="M41.9,19.3s1.2-.3,2.9-.1c1.7.2,5.8.9,8.2.7,4.2-.4,7.4-2.7,7-2.6-.4,0-4.3,2.2-8.6,1.9-1.8-.1-5.1-.5-6.7-.4s-2.8.5-2.8.5Z" />
+        <path fill="#f0f7fb" d="M75.5,12.6c.2.1,2-.8,4.3-1.1,2.3-.2,2.1-.3,2.1-.5s-1.8-.4-3.4,0c-1.6.5-3.2,1.5-3,1.6Z" />
+        <path fill="#f0f7fb" d="M15.6,13.2c0-.1,4.3,0,6.7.5,2.4.5,5,1.9,5,2s-2.7-.8-5.1-1.4c-2.3-.6-6.5-1-6.6-1.1Z" />
+    </svg>
+
     <!-- Pejabat -->
-    <section class="pejabat-section pejabat-background">
+    <section class="pejabat-section">
         <div class="container my-5 py-5">
             <div class="row">
                 <div class="col-lg-12 text-center">
                     <h2 class="section-title" data-aos="fade-up">Pejabat</h2>
+
                     <div class="row d-flex align-items-stretch mt-4">
                         <!-- Kepala Dinas -->
                         <div class="col-md-6 mb-4">
                             <div class="card pejabat-card h-100" data-aos="fade-right">
-                                <img src="https://perkim.samarindakota.go.id/public/files/pejabat/foto_landscape/250108064237-104f4b20-db83-4918-9c6d-3c4352e91c55.jpg"
+                                <img src="https://perkim.samarindakota.go.id/files/pejabat/foto_landscape/260316082517-28a3ccde-07f4-424e-b003-f038a58d44ee.jpg"
                                     class="card-img-top pejabat-img1" alt="Kepala Dinas">
                                 <div
                                     class="card-body pejabat-body text-center d-flex flex-column justify-content-center align-items-center">
-                                    <h5 class="card-title">Herwan Rifa&#039;i, S.Sos, M.Si</h5>
-                                    <p class="card-text">Kepala Dinas</p>
+                                    <h5 class="card-title">-</h5>
+                                    <p class="card-text">KEPALA DINAS</p>
                                 </div>
                             </div>
                         </div>
@@ -439,12 +491,12 @@
                         <!-- Sekretaris -->
                         <div class="col-md-6 mb-4">
                             <div class="card pejabat-card h-100" data-aos="fade-left">
-                                <img src="https://perkim.samarindakota.go.id/public/files/pejabat/foto_landscape/250108064259-765628e1-c2f6-4ee3-9d77-2ff871747f67.jpg"
+                                <img src="https://perkim.samarindakota.go.id/files/pejabat/foto_landscape/250108064259-765628e1-c2f6-4ee3-9d77-2ff871747f67.jpg"
                                     class="card-img-top pejabat-img1" alt="Sekretaris">
                                 <div
                                     class="card-body pejabat-body text-center d-flex flex-column justify-content-center align-items-center">
                                     <h5 class="card-title">Muhammad Cecep Herly, ST, MT</h5>
-                                    <p class="card-text">Sekretaris</p>
+                                    <p class="card-text">SEKRETARIS</p>
                                 </div>
                             </div>
                         </div>
@@ -454,13 +506,13 @@
                         <!-- Kabid Perumahan -->
                         <div class="col-md-4 mb-4">
                             <div class="card pejabat-card h-100" data-aos="fade-right">
-                                <img src="https://perkim.samarindakota.go.id/public/files/pejabat/foto_landscape/250108064601-5eb8262b-1c09-4acd-8fa8-da047d2131c8.jpg"
+                                <img src="https://perkim.samarindakota.go.id/files/pejabat/foto_landscape/250108064601-5eb8262b-1c09-4acd-8fa8-da047d2131c8.jpg"
                                     class="card-img-top pejabat-img2" alt="Kabid Perumahan">
                                 <div
                                     class="card-body pejabat-body text-center d-flex flex-column justify-content-center align-items-center">
                                     <h5 class="card-title">Tajudin Husen, ST, MM
                                     </h5>
-                                    <p class="card-text">Kepala Bidang Perumahan
+                                    <p class="card-text">KEPALA BIDANG PERUMAHAN
                                     </p>
                                 </div>
                             </div>
@@ -469,15 +521,15 @@
                         <!-- Kabid Permukiman -->
                         <div class="col-md-4 mb-4">
                             <div class="card pejabat-card h-100" data-aos="fade-up">
-                                <img src="https://perkim.samarindakota.go.id/public/files/pejabat/foto_landscape/250108064529-0f34169a-93c4-4db0-a9db-916d5108632a.jpg"
+                                <img src="https://perkim.samarindakota.go.id/files/pejabat/foto_landscape/251027105009-77c365e0-8227-444b-8eec-72e23188f36c.jpg"
                                     class="card-img-top pejabat-img2" alt="Kabid Permukiman">
                                 <div
                                     class="card-body pejabat-body text-center d-flex flex-column justify-content-center align-items-center">
                                     <h5 class="card-title">
-                                        -
+                                        Ronny Surya, ST
                                     </h5>
                                     <p class="card-text">
-                                        Kepala Bidang Kawasan Permukiman
+                                        KEPALA BIDANG KAWASAN PERMUKIMAN
                                     </p>
                                 </div>
                             </div>
@@ -486,13 +538,13 @@
                         <!-- Kabid PSU -->
                         <div class="col-md-4 mb-4">
                             <div class="card pejabat-card h-100" data-aos="fade-left">
-                                <img src="https://perkim.samarindakota.go.id/public/files/pejabat/foto_landscape/250108064415-57b0e08d-199f-4dff-9d7a-d7660fcbbae5.jpg"
+                                <img src="https://perkim.samarindakota.go.id/files/pejabat/foto_landscape/250108064415-57b0e08d-199f-4dff-9d7a-d7660fcbbae5.jpg"
                                     class="card-img-top pejabat-img2" alt="Kabid Permukiman">
                                 <div
                                     class="card-body pejabat-body text-center d-flex flex-column justify-content-center align-items-center">
                                     <h5 class="card-title">Eddy Djunaidi, ST, M.Si
                                     </h5>
-                                    <p class="card-text">Kepala Bidang Prasarana, Sarana, Utilitas Umum
+                                    <p class="card-text">KEPALA BIDANG PRASARANA, SARANA DAN UTILITAS UMUM
                                     </p>
                                 </div>
                             </div>
@@ -503,10 +555,155 @@
         </div>
     </section>
 
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+        y="0px" viewBox="0 0 283.5 27.8" style="enable-background:new 0 0 283.5 27.8;" xml:space="preserve">
+        <style type="text/css">
+            .st0 {
+                fill: #F8F9FA;
+            }
+        </style>
+        <g>
+            <g id="Layer_1_00000147905675273480229730000011213634339741894062_">
+                <g id="Layer_1-2">
+                    <path class="st0"
+                        d="M283.5,18.5v9.7H0l0-10.8c0,0,6.5,1.6,16.8,0.5c4.8-0.6,10.1-2.5,15.8-3.7s10.5-1.5,12-1.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c5.9-0.2,11,0.5,14.2,0.9c7.6,0.9,13.2,3.5,17,4.7c3.9,1.2,9.1,1.9,10.5,2c13.2,0.8,45.3-15.5,63-15.8c16.6-0.3,30,6.1,36.6,9.3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c5.9,2.8,6.4,3,18,7.4s33.4-3.7,44.7-5.7c8.3-1.5,14.1-1.8,20.9-1.5C276.2,14.2,283.5,18.5,283.5,18.5L283.5,18.5z M260.8,16.9
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c0.6-1-1.1-0.9-4.1-0.4c-2.9,0.4-5.7,1.8-6,1.9c-0.3,0.1,3.5-1.1,5.8-1.1C258.8,17.3,260.1,17.9,260.8,16.9
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C260.8,16.9,260.8,16.9,260.8,16.9z M242.4,19.7L242.4,19.7c0,0-2.5-0.1-5.8,0.5c-3.1,0.5-9.1,2-12.4,2.7
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c-8,1.7-16.9,1.1-17.6,1.1c-0.7,0,6.9,1.1,15.1,0c4.8-0.7,11.9-2.7,15.1-3.5C240,19.8,242.4,19.6,242.4,19.7L242.4,19.7z
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    M166.7,12.7c-2.4-0.5-2.2-0.8-7.6-1.6s-11.2-0.2-11.2,0c-0.1,0.1,4.9,0.1,8.8,0.5c3.8,0.4,7.9,1.4,10,2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c5.2,1.4,20.2,6.8,18.5,6.1C183.5,19,170.5,13.5,166.7,12.7z M199.1,21.3c-0.1,0-2.1-0.6-5.1-1.8c-3.1-1.2-6.8-3.1-6.6-3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c0.2,0.2,2.9,2.2,6.9,3.7S199.3,21.3,199.1,21.3C199.1,21.3,199.1,21.3,199.1,21.3z M278.9,19.5c-3.9-1.9-7.2-2.5-7.4-2.5
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c-0.2-0.1,3.8,1.3,6.7,2.7c2.9,1.4,4.7,2.5,4.8,2.5C283.1,22.3,282.8,21.4,278.9,19.5z M31.3,16.6c-0.1-0.3-2.1-0.4-5.4,0.7
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    s-3.5,1.1-5.7,1.6c-4.3,1-12.2,0.7-12.5,0.7c-0.4,0.2,7.3,1,11.3,0.2c2.4-0.4,5.2-1,7.8-2C29.4,16.8,31.4,16.8,31.3,16.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    L31.3,16.6z M73,19c-0.4-0.1,5.9,3.1,11.1,3.7s6.2,0,6.2-0.3s-4,0.3-8.9-0.8C76.5,20.6,73.4,19.1,73,19L73,19z M76.5,23.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c1.6,0.4,2.7,0.2,2.7,0.2c0-0.1,0.4-0.3-1.9-0.6c-2.3-0.4-5.5-1.7-5.7-1.7C71.4,21.6,74.8,23.1,76.5,23.6z M98.7,22.8
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c1.6-0.5,2.5-1.2,2.4-1.3s0.2-0.5-1.9,0.5s-5.6,1.6-5.6,1.8C93.5,24,97.1,23.4,98.7,22.8z M65.4,17.1c0.1,0.3-0.1,0.2,1.6,0.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c1.6,0.4,2.1,0.7,2.5,0.8s-0.6-0.5-2.2-1.2S65.4,16.8,65.4,17.1L65.4,17.1z M38.2,15.5c1.6,0.1,1.6-0.1,1.6-0.4s-0.8-0.3-2-0.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c-1.2,0.1-3.5,0.9-3.3,0.9S36.6,15.4,38.2,15.5z M144,6.8c-6.5,0.2-20.1,5.2-16.5,4.1c3.6-1.1,12.1-3.5,17.2-3.5s7.4-0.4,7.5-0.3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    S150.5,6.6,144,6.8z" />
+                    <path class="st0"
+                        d="M269.6,10.2c0.1,0-1.9-0.8-6.8-0.4c-3.3,0.2-16.6,3-17,3.3c-0.4,0.3,9.3-2.2,16.6-2.9
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C265,9.9,269.5,10.3,269.6,10.2C269.6,10.2,269.6,10.2,269.6,10.2z" />
+                    <path class="st0"
+                        d="M218.9,20.3c-7.4,0.6-13-1.1-13.3-1.2c-0.4-0.1,7.3,0.7,12.3,0.5s9.3-1.1,9.5-1.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C227.6,18.3,226.3,19.7,218.9,20.3z" />
+                    <path class="st0"
+                        d="M204.5,15.3c0.1-0.1,1.3,0.2,2.5,0.2c1.1-0.1,1.1,0,1.1,0.2s-0.6,0.3-1.4,0.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C205.9,15.8,204.5,15.3,204.5,15.3C204.5,15.3,204.5,15.3,204.5,15.3z" />
+                    <path class="st0"
+                        d="M194.9,14.9c-2.1-1-6.2-2.7-6.3-2.6c-0.1,0,4.2,2.2,6.1,3.1c1.9,1,6.3,2.3,6.3,2.2
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C201,17.5,197,15.9,194.9,14.9z" />
+                    <path class="st0"
+                        d="M147.7,1.1c-3.3,0.2-16.6,3-17,3.3c-0.4,0.3,9.3-2.2,16.6-2.9c2.6-0.3,7.1,0.1,7.2,0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C154.6,1.4,152.6,0.7,147.7,1.1z" />
+                    <path class="st0"
+                        d="M41.9,8.9c0,0,1.2,0.4,2.8,0.5s4.9-0.3,6.7-0.4c4.3-0.3,8.2,1.9,8.6,1.9c0.4,0.1-2.8-2.2-7-2.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    c-2.4-0.2-6.5,0.5-8.2,0.7S41.9,8.9,41.9,8.9L41.9,8.9z" />
+                    <path class="st0"
+                        d="M75.5,15.6c-0.2,0.1,1.4,1.1,3,1.6c1.6,0.4,3.4,0.2,3.4,0s0.2-0.3-2.1-0.5C77.5,16.4,75.7,15.5,75.5,15.6
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    L75.5,15.6z" />
+                    <path class="st0"
+                        d="M22.2,13.9c2.4-0.6,5.1-1.5,5.1-1.4s-2.6,1.5-5,2c-2.4,0.5-6.7,0.6-6.7,0.5C15.7,14.9,19.9,14.5,22.2,13.9z" />
+                </g>
+            </g>
+        </g>
+    </svg>
+
     <!-- Konten Utama -->
     <section class="konten-utama-section">
         <div class="container">
             <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title" data-aos="fade-up"><i class="fas fa-trophy"></i> Penghargaan</h2>
+
+                    <div class="row">
+                                                    <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
+                                <div class="card news-card"
+                                     data-aos="fade-right" >
+                                    <div class="position-relative">
+                                        <img src="https://perkim.samarindakota.go.id/files/cover_penghargaan/260512115058-5047f3c9-7af4-40b9-a098-7721566eabe6.jpg"
+                                            class="card-img-top news-img" alt="Foto Penghargaan">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Disperkim Samarinda Raih Terbaik 2, Bukti Nyata Keterbukaan Informasi</h5>
+                                        <div class="news-meta">
+                                            <span><i class="fas fa-user"></i>
+                                                Meyliza</span>
+                                            <span class="mx-2">|</span>
+                                            <span><i class="fas fa-calendar-alt"></i>
+                                                04-05-2026</span>
+                                            <span class="mx-2">|</span>
+                                            <span><i class="fas fa-eye"></i>
+                                                76 Kali</span>
+                                        </div>
+                                        <a href="https://perkim.samarindakota.go.id/media-center/penghargaan/detail/5047f3c9-7af4-40b9-a098-7721566eabe6"
+                                            class="btn btn-sm btn-primary mt-auto align-self-start">Baca
+                                            Selengkapnya</a>
+                                    </div>
+                                </div>
+                            </div>
+                                                    <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
+                                <div class="card news-card"
+                                     data-aos="fade-up" >
+                                    <div class="position-relative">
+                                        <img src="https://perkim.samarindakota.go.id/files/cover_penghargaan/251009110557-17f4b3f8-61ac-4629-821e-d06acc09be27.jpg"
+                                            class="card-img-top news-img" alt="Foto Penghargaan">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Disperkim Kota Samarinda Meraih Peringkat 6 Dari 30 Kategori Perangkat Daerah Kab/Kota Dalam Keterbukaan Informasi Se-Provinsi Kalimantan Timur.</h5>
+                                        <div class="news-meta">
+                                            <span><i class="fas fa-user"></i>
+                                                Meyliza</span>
+                                            <span class="mx-2">|</span>
+                                            <span><i class="fas fa-calendar-alt"></i>
+                                                03-10-2025</span>
+                                            <span class="mx-2">|</span>
+                                            <span><i class="fas fa-eye"></i>
+                                                404 Kali</span>
+                                        </div>
+                                        <a href="https://perkim.samarindakota.go.id/media-center/penghargaan/detail/17f4b3f8-61ac-4629-821e-d06acc09be27"
+                                            class="btn btn-sm btn-primary mt-auto align-self-start">Baca
+                                            Selengkapnya</a>
+                                    </div>
+                                </div>
+                            </div>
+                                                    <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
+                                <div class="card news-card"
+                                     data-aos="fade-left" >
+                                    <div class="position-relative">
+                                        <img src="https://perkim.samarindakota.go.id/files/cover_penghargaan/250828084030-e3d56c5b-6c5e-4c92-9c25-2887c33948c0.jpg"
+                                            class="card-img-top news-img" alt="Foto Penghargaan">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Disperkim Samarinda Raih Juara I Lomba Kebersihan Antar Perangkat Daerah</h5>
+                                        <div class="news-meta">
+                                            <span><i class="fas fa-user"></i>
+                                                Meyliza</span>
+                                            <span class="mx-2">|</span>
+                                            <span><i class="fas fa-calendar-alt"></i>
+                                                25-08-2025</span>
+                                            <span class="mx-2">|</span>
+                                            <span><i class="fas fa-eye"></i>
+                                                448 Kali</span>
+                                        </div>
+                                        <a href="https://perkim.samarindakota.go.id/media-center/penghargaan/detail/e3d56c5b-6c5e-4c92-9c25-2887c33948c0"
+                                            class="btn btn-sm btn-primary mt-auto align-self-start">Baca
+                                            Selengkapnya</a>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                                                    <div class="text-center mt-3" data-aos="fade-up">
+                                <a href="https://perkim.samarindakota.go.id/media-center/penghargaan"
+                                    class="btn btn-primary mt-auto align-self-start">Lihat Semua Penghargaan</a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+
+            <div class="row my-5 py-5">
                 <div class="col-lg-12 text-center">
                     <h2 class="section-title" data-aos="fade-up">Artikel & Berita</h2>
 
@@ -534,23 +731,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-right" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250724050455-60d2ff25-d43a-427a-b640-1033bd47b311.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260720012949-3c9d2cb2-6cea-452d-9c08-55ffd05f9efc.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel Perumahan</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Tinjauan lokasi ke Perumahan Villa Tamara di Jl. A.W. Syahrani terkait serah terima PSU Perumahan di Kota Samarinda</h5>
+                                                    <h5 class="card-title">Tim Developer Perumahan Gria Mahakam City Melakukan Pemaparan Materi Proses Serah Terima PSU</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            24-07-2025</span>
+                                                            07-07-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            10 Kali</span>
+                                                            5 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/53bf8357-ab87-4378-ab50-33e75b653660/60d2ff25-d43a-427a-b640-1033bd47b311"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/53bf8357-ab87-4378-ab50-33e75b653660/3c9d2cb2-6cea-452d-9c08-55ffd05f9efc"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -560,23 +757,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-up" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250724051834-95c91f9c-feb2-4ca8-86dc-c76609e6dd68.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260720013630-07ba88d4-d31f-491b-84fc-c74427784b1b.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel Perumahan</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Menerima Kunjungan Kerja Dari Disperkim Kukar Terkait Serah Terima PSU Perumahan</h5>
+                                                    <h5 class="card-title">Tim Developer Pandan Wangi Mansion Melakukan Pemaparan Materi Proses Serah Terima PSU</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            24-07-2025</span>
+                                                            07-07-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            3 Kali</span>
+                                                            6 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/53bf8357-ab87-4378-ab50-33e75b653660/95c91f9c-feb2-4ca8-86dc-c76609e6dd68"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/53bf8357-ab87-4378-ab50-33e75b653660/07ba88d4-d31f-491b-84fc-c74427784b1b"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -586,23 +783,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-left" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250715110343-4db2baab-e91a-4378-9a94-f5762919520f.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260630014711-bc35722f-5700-4701-ac7f-f71df161fbb9.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel Perumahan</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Tim Bidang Perumahan Melakukan Peninjauan Terhadap Tanah Longsor Di Jl. Oto Iskandardinata, Gg. 12, RT. 14, Kel. Sidodamai, Kec. Samarinda Ilir</h5>
+                                                    <h5 class="card-title">Serah Terima Pembangunan PT. TIMUR MARGADJAJA</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            09-07-2025</span>
+                                                            29-06-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            6 Kali</span>
+                                                            15 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/53bf8357-ab87-4378-ab50-33e75b653660/4db2baab-e91a-4378-9a94-f5762919520f"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/53bf8357-ab87-4378-ab50-33e75b653660/bc35722f-5700-4701-ac7f-f71df161fbb9"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -620,23 +817,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-right" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250728090041-ba697d99-e479-478e-80ca-3552502f8a94.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260720013908-7bce7ad3-85b4-4507-870e-474f299f8221.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel Kawasan Permukiman</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Bantuan Stimulan Perumahan Swadaya Kec. Samarinda Ulu, Kel. Sidodadi, RT. 32 ( Ibu Srianah )</h5>
+                                                    <h5 class="card-title">Pelaksanaan Sosialisasi Program RTLH Tahun 2026 Untuk Mewujudkan Rumah Layak Huni</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            28-07-2025</span>
+                                                            16-07-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            0 Kali</span>
+                                                            7 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/e217730c-3096-4237-a06e-10957ac6a529/ba697d99-e479-478e-80ca-3552502f8a94"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/e217730c-3096-4237-a06e-10957ac6a529/7bce7ad3-85b4-4507-870e-474f299f8221"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -646,23 +843,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-up" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250724050232-aa6375d1-d23b-444c-9baf-0f687a43324a.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260608035318-6ce9449e-9ba4-4fab-b864-78ea4ee872f5.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel Kawasan Permukiman</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Bantuan Stimulan Perumahan Swadaya Kec. Samarinda Ulu, Kel. Sidodadi, RT. 32 ( Pak Sarjono 59 )</h5>
+                                                    <h5 class="card-title">Langkah Pemkot SeriusPenataan Kumuh Kampung Tenun Dan Waterfront City Lambung Mangkurat</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            24-07-2025</span>
+                                                            26-05-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            3 Kali</span>
+                                                            58 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/e217730c-3096-4237-a06e-10957ac6a529/aa6375d1-d23b-444c-9baf-0f687a43324a"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/e217730c-3096-4237-a06e-10957ac6a529/6ce9449e-9ba4-4fab-b864-78ea4ee872f5"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -672,23 +869,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-left" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250715112315-d3130ee9-f2ca-4994-8aa2-dc29a8128162.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260415112110-738d62a5-d26a-440d-ad6d-48fafe3b06f9.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel Kawasan Permukiman</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Bantuan Stimulan Perumahan Swadaya Kec. Samarinda Ulu, Kel. Sidodadi, RT. 32 ( Pak Sarjono 55 )</h5>
+                                                    <h5 class="card-title">Disperkim Kota Samarinda Terus Melakukan Pendataan Kampung Tenun</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            15-07-2025</span>
+                                                            11-04-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4 Kali</span>
+                                                            157 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/e217730c-3096-4237-a06e-10957ac6a529/d3130ee9-f2ca-4994-8aa2-dc29a8128162"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/e217730c-3096-4237-a06e-10957ac6a529/738d62a5-d26a-440d-ad6d-48fafe3b06f9"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -705,23 +902,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-right" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250715110725-c06b9d5a-e261-478d-87ed-618b1c1d9ec9.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260730034522-baa803c6-3e7f-4fd6-a9b8-15a7cca9448d.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel PSU</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Pemeliharaan PJU, Dan Perawatan PJU Di Berbagai Lokasi</h5>
+                                                    <h5 class="card-title">Tim Pemakaman Disperkim Samarinda Melakukan Satu Pemakaman Warga Terlantar (30/07/2026)</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            11-07-2025</span>
+                                                            30-07-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4 Kali</span>
+                                                            1 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/65c2902f-5290-487a-9ad8-363cd9c85234/c06b9d5a-e261-478d-87ed-618b1c1d9ec9"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/65c2902f-5290-487a-9ad8-363cd9c85234/baa803c6-3e7f-4fd6-a9b8-15a7cca9448d"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -731,23 +928,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-up" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250715110907-6a30b337-2c4d-48d8-9725-efc99b8f105f.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260730090706-950e9679-7111-4527-9d5e-e71def68f9d1.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel PSU</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Pemeliharaan PJU Di Yonzipur Makroman Dan Jl. Gatot Subroto</h5>
+                                                    <h5 class="card-title">Disperkim Mengawal PROBEBAYA 2026 Menuju Pembangunan Yang Tepat Sasaran</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            11-07-2025</span>
+                                                            30-07-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4 Kali</span>
+                                                            3 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/65c2902f-5290-487a-9ad8-363cd9c85234/6a30b337-2c4d-48d8-9725-efc99b8f105f"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/65c2902f-5290-487a-9ad8-363cd9c85234/950e9679-7111-4527-9d5e-e71def68f9d1"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -757,23 +954,23 @@
                                             <div class="card news-card"
                                                  data-aos="fade-left" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_bidang/250708110511-77bf5d1b-b887-4a03-9860-155fde589315.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_bidang/260730034433-8ea7ce91-f762-4d04-935f-a31b52fdeb54.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Artikel PSU</span>
                                                 </div>
                                                 <div class="card-body">
-                                                    <h5 class="card-title">Perawatan PJU Di Dua Lokasi Jl. Marhusin Sei Kapih Dan  Jl. W. Monginsidi Gg. 3</h5>
+                                                    <h5 class="card-title">FGD Dan Evaluasi Tenaga Pendamping PROBEBAYA Kota Samarinda Perkuat Sinergi Menuju Pelaksanaan Program Yang Berkualitas</h5>
                                                     <div class="news-meta">
                                                         <span><i class="fas fa-user"></i>
                                                             Meyliza</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-calendar-alt"></i>
-                                                            08-07-2025</span>
+                                                            30-07-2026</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4 Kali</span>
+                                                            0 Kali</span>
                                                     </div>
-                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/65c2902f-5290-487a-9ad8-363cd9c85234/77bf5d1b-b887-4a03-9860-155fde589315"
+                                                    <a href="https://perkim.samarindakota.go.id/artikel-bidang/detail/65c2902f-5290-487a-9ad8-363cd9c85234/8ea7ce91-f762-4d04-935f-a31b52fdeb54"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
                                                         Selengkapnya</a>
                                                 </div>
@@ -790,9 +987,100 @@
                                             <div class="card news-card"
                                                  data-aos="fade-right" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_dw/240620-d1c32f1b-83e7-485e-8c1c-b113c30b8e30.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_berita_dinas/260730113842-a610615a-be69-4afb-a25b-200960108550.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
-                                                    <span class="news-category">Artikel Dharma Wanita</span>
+                                                    <span class="news-category">Artikel Sekretariat</span>
+                                                </div>
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Disperkim Kota Samarinda Dukung Gerakan Sedekah Sampah Bersama Kecamatan Sungai Pinang Dan DLH</h5>
+                                                    <div class="news-meta">
+                                                        <span><i class="fas fa-user"></i>
+                                                            Meyliza</span>
+                                                        <span class="mx-2">|</span>
+                                                        <span><i class="fas fa-calendar-alt"></i>
+                                                            30-07-2026</span>
+                                                        <span class="mx-2">|</span>
+                                                        <span><i class="fas fa-eye"></i>
+                                                            0 Kali</span>
+                                                    </div>
+                                                    <a href="https://perkim.samarindakota.go.id/berita-dinas/detail/4825cec2-8bb4-4dd5-a633-d6342251eb13/a610615a-be69-4afb-a25b-200960108550"
+                                                        class="btn btn-sm btn-primary mt-auto align-self-start">Baca
+                                                        Selengkapnya</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                            <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
+                                            <div class="card news-card"
+                                                 data-aos="fade-up" >
+                                                <div class="position-relative">
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_berita_dinas/260729010024-16bf8d52-0e37-4fab-a01e-c9c776075fad.jpg"
+                                                        class="card-img-top news-img" alt="Foto Artikel">
+                                                    <span class="news-category">Artikel Sekretariat</span>
+                                                </div>
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Menyusun HCDP, Mewujudkan SDM Berdaya Saing</h5>
+                                                    <div class="news-meta">
+                                                        <span><i class="fas fa-user"></i>
+                                                            Meyliza</span>
+                                                        <span class="mx-2">|</span>
+                                                        <span><i class="fas fa-calendar-alt"></i>
+                                                            29-07-2026</span>
+                                                        <span class="mx-2">|</span>
+                                                        <span><i class="fas fa-eye"></i>
+                                                            0 Kali</span>
+                                                    </div>
+                                                    <a href="https://perkim.samarindakota.go.id/berita-dinas/detail/4825cec2-8bb4-4dd5-a633-d6342251eb13/16bf8d52-0e37-4fab-a01e-c9c776075fad"
+                                                        class="btn btn-sm btn-primary mt-auto align-self-start">Baca
+                                                        Selengkapnya</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                            <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
+                                            <div class="card news-card"
+                                                 data-aos="fade-left" >
+                                                <div class="position-relative">
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_berita_dinas/260720014912-67165692-9ad7-4972-a62b-89e948554531.jpg"
+                                                        class="card-img-top news-img" alt="Foto Artikel">
+                                                    <span class="news-category">Artikel Sekretariat</span>
+                                                </div>
+                                                <div class="card-body">
+                                                    <h5 class="card-title">Membangun Integritas, Mewujudkan Indonesia Bebas Korupsi</h5>
+                                                    <div class="news-meta">
+                                                        <span><i class="fas fa-user"></i>
+                                                            Meyliza</span>
+                                                        <span class="mx-2">|</span>
+                                                        <span><i class="fas fa-calendar-alt"></i>
+                                                            14-07-2026</span>
+                                                        <span class="mx-2">|</span>
+                                                        <span><i class="fas fa-eye"></i>
+                                                            3 Kali</span>
+                                                    </div>
+                                                    <a href="https://perkim.samarindakota.go.id/berita-dinas/detail/4825cec2-8bb4-4dd5-a633-d6342251eb13/67165692-9ad7-4972-a62b-89e948554531"
+                                                        class="btn btn-sm btn-primary mt-auto align-self-start">Baca
+                                                        Selengkapnya</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    
+                                    <div class="text-center mt-3" data-aos="fade-up">
+                                        <a href="https://perkim.samarindakota.go.id/bidang/4825cec2-8bb4-4dd5-a633-d6342251eb13"
+                                            class="btn btn-primary">Lihat Semua Artikel Sekretariat</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Berita Tab -->
+                        <div class="tab-pane fade" id="berita" role="tabpanel" aria-labelledby="berita-tab">
+                            <div class="row justify-content-center align-items-center">
+                                <div class="row">
+                                                                            <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
+                                            <div class="card news-card"
+                                                 data-aos="fade-right" >
+                                                <div class="position-relative">
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_dw/240620-d1c32f1b-83e7-485e-8c1c-b113c30b8e30.jpg"
+                                                        class="card-img-top news-img" alt="Foto Artikel">
+                                                    <span class="news-category">Berita Dharma Wanita</span>
                                                 </div>
                                                 <div class="card-body">
                                                     <h5 class="card-title">DHARMA WANITA DISPERKIM BERBAGI</h5>
@@ -804,7 +1092,7 @@
                                                             20-06-2024</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4181 Kali</span>
+                                                            4539 Kali</span>
                                                     </div>
                                                     <a href="https://perkim.samarindakota.go.id/media-center/artikel-dharma-wanita/detail/d1c32f1b-83e7-485e-8c1c-b113c30b8e30"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
@@ -816,9 +1104,9 @@
                                             <div class="card news-card"
                                                  data-aos="fade-up" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_dw/240223-156326c9-e5ad-452e-845a-afc3140d8125.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_dw/240223-156326c9-e5ad-452e-845a-afc3140d8125.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
-                                                    <span class="news-category">Artikel Dharma Wanita</span>
+                                                    <span class="news-category">Berita Dharma Wanita</span>
                                                 </div>
                                                 <div class="card-body">
                                                     <h5 class="card-title">PERINGATAN ISRA MI&#039;RAJ DHARMA WANITA DISPERKIM </h5>
@@ -830,7 +1118,7 @@
                                                             23-02-2024</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4214 Kali</span>
+                                                            4550 Kali</span>
                                                     </div>
                                                     <a href="https://perkim.samarindakota.go.id/media-center/artikel-dharma-wanita/detail/156326c9-e5ad-452e-845a-afc3140d8125"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
@@ -842,9 +1130,9 @@
                                             <div class="card news-card"
                                                  data-aos="fade-left" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_artikel_dw/240222-53534f3b-f860-4ab6-a3c1-4278c78caa66.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_artikel_dw/240222-53534f3b-f860-4ab6-a3c1-4278c78caa66.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
-                                                    <span class="news-category">Artikel Dharma Wanita</span>
+                                                    <span class="news-category">Berita Dharma Wanita</span>
                                                 </div>
                                                 <div class="card-body">
                                                     <h5 class="card-title">APEL SENIN HARI KARTINI</h5>
@@ -856,7 +1144,7 @@
                                                             22-02-2024</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            4182 Kali</span>
+                                                            4465 Kali</span>
                                                     </div>
                                                     <a href="https://perkim.samarindakota.go.id/media-center/artikel-dharma-wanita/detail/53534f3b-f860-4ab6-a3c1-4278c78caa66"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
@@ -871,103 +1159,12 @@
                                                 Wanita</a>
                                         </div>
                                                                     </div>
-                            </div>
-                        </div>
-
-                        <!-- Berita Tab -->
-                        <div class="tab-pane fade" id="berita" role="tabpanel" aria-labelledby="berita-tab">
-                            <div class="row justify-content-center align-items-center">
-                                <div class="row">
-                                                                            <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
-                                            <div class="card news-card"
-                                                 data-aos="fade-left" >
-                                                <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_berita_dinas/250728090208-ca4d7114-4edd-482d-ba24-d75885162da0.jpg"
-                                                        class="card-img-top news-img" alt="Foto Artikel">
-                                                    <span class="news-category">Berita Dinas</span>
-                                                </div>
-                                                <div class="card-body">
-                                                    <h5 class="card-title">APEL SENIN DI LINGKUNGAN DISPERKIM KOTA SAMARINDA (28 Juli 2025)</h5>
-                                                    <div class="news-meta">
-                                                        <span><i class="fas fa-user"></i>
-                                                            Meyliza</span>
-                                                        <span class="mx-2">|</span>
-                                                        <span><i class="fas fa-calendar-alt"></i>
-                                                            28-07-2025</span>
-                                                        <span class="mx-2">|</span>
-                                                        <span><i class="fas fa-eye"></i>
-                                                            2 Kali</span>
-                                                    </div>
-                                                    <a href="https://perkim.samarindakota.go.id/berita-dinas/detail/4825cec2-8bb4-4dd5-a633-d6342251eb13/ca4d7114-4edd-482d-ba24-d75885162da0"
-                                                        class="btn btn-sm btn-primary mt-auto align-self-start">Baca
-                                                        Selengkapnya</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                                                            <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
-                                            <div class="card news-card"
-                                                 data-aos="fade-left" >
-                                                <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_berita_dinas/250622123354-ea74f681-b353-454e-8e23-8904dbccf2ad.jpg"
-                                                        class="card-img-top news-img" alt="Foto Artikel">
-                                                    <span class="news-category">Berita Dinas</span>
-                                                </div>
-                                                <div class="card-body">
-                                                    <h5 class="card-title">Pelaksanaan Qurban Oleh Dinas Perumahan Dan Kawasan Permukiman Pada Tahun 1446 H</h5>
-                                                    <div class="news-meta">
-                                                        <span><i class="fas fa-user"></i>
-                                                            Meyliza</span>
-                                                        <span class="mx-2">|</span>
-                                                        <span><i class="fas fa-calendar-alt"></i>
-                                                            07-06-2025</span>
-                                                        <span class="mx-2">|</span>
-                                                        <span><i class="fas fa-eye"></i>
-                                                            2061 Kali</span>
-                                                    </div>
-                                                    <a href="https://perkim.samarindakota.go.id/berita-dinas/detail/4825cec2-8bb4-4dd5-a633-d6342251eb13/ea74f681-b353-454e-8e23-8904dbccf2ad"
-                                                        class="btn btn-sm btn-primary mt-auto align-self-start">Baca
-                                                        Selengkapnya</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                                                            <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
-                                            <div class="card news-card"
-                                                 data-aos="fade-left" >
-                                                <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_berita_dinas/250602-d68a8653-9f41-4e52-a028-3bec8cd773e0.jpg"
-                                                        class="card-img-top news-img" alt="Foto Artikel">
-                                                    <span class="news-category">Berita Dinas</span>
-                                                </div>
-                                                <div class="card-body">
-                                                    <h5 class="card-title">APEL SENIN DI LINGKUNGAN DISPERKIM KOTA SAMARINDA (02 Juni 2025)</h5>
-                                                    <div class="news-meta">
-                                                        <span><i class="fas fa-user"></i>
-                                                            Meyliza</span>
-                                                        <span class="mx-2">|</span>
-                                                        <span><i class="fas fa-calendar-alt"></i>
-                                                            02-06-2025</span>
-                                                        <span class="mx-2">|</span>
-                                                        <span><i class="fas fa-eye"></i>
-                                                            2108 Kali</span>
-                                                    </div>
-                                                    <a href="https://perkim.samarindakota.go.id/berita-dinas/detail/4825cec2-8bb4-4dd5-a633-d6342251eb13/d68a8653-9f41-4e52-a028-3bec8cd773e0"
-                                                        class="btn btn-sm btn-primary mt-auto align-self-start">Baca
-                                                        Selengkapnya</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    
-                                    <div class="text-center mt-3" data-aos="fade-up">
-                                        <a href="https://perkim.samarindakota.go.id/bidang/4825cec2-8bb4-4dd5-a633-d6342251eb13"
-                                            class="btn btn-primary">Lihat Semua Berita Dinas</a>
-                                    </div>
-                                </div>
                                 <div class="row mt-5">
                                                                             <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
                                             <div class="card news-card"
-                                                 data-aos="fade-left" >
+                                                 data-aos="fade-right" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_berita_pemkot/241219-5a4612d7-7992-429b-a53d-faf87e5feade.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_berita_pemkot/241219-5a4612d7-7992-429b-a53d-faf87e5feade.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Berita Pemkot</span>
                                                 </div>
@@ -981,7 +1178,7 @@
                                                             19-12-2024</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            8279 Kali</span>
+                                                            8803 Kali</span>
                                                     </div>
                                                     <a href="https://perkim.samarindakota.go.id/media-center/berita-pemkot/detail/5a4612d7-7992-429b-a53d-faf87e5feade"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
@@ -991,9 +1188,9 @@
                                         </div>
                                                                             <div class="col-sm-12 col-md-4 col-lg-4 mb-4">
                                             <div class="card news-card"
-                                                 data-aos="fade-left" >
+                                                 data-aos="fade-up" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_berita_pemkot/241218-da5a90d8-f203-49d3-ad0e-4728d2c28253.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_berita_pemkot/241218-da5a90d8-f203-49d3-ad0e-4728d2c28253.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Berita Pemkot</span>
                                                 </div>
@@ -1007,7 +1204,7 @@
                                                             18-12-2024</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            8228 Kali</span>
+                                                            8589 Kali</span>
                                                     </div>
                                                     <a href="https://perkim.samarindakota.go.id/media-center/berita-pemkot/detail/da5a90d8-f203-49d3-ad0e-4728d2c28253"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
@@ -1019,7 +1216,7 @@
                                             <div class="card news-card"
                                                  data-aos="fade-left" >
                                                 <div class="position-relative">
-                                                    <img src="https://perkim.samarindakota.go.id/public/files/cover_berita_pemkot/241214-e96cddb7-76a7-41e6-9e4c-5d4af622a31b.jpg"
+                                                    <img src="https://perkim.samarindakota.go.id/files/cover_berita_pemkot/241214-e96cddb7-76a7-41e6-9e4c-5d4af622a31b.jpg"
                                                         class="card-img-top news-img" alt="Foto Artikel">
                                                     <span class="news-category">Berita Pemkot</span>
                                                 </div>
@@ -1033,7 +1230,7 @@
                                                             14-12-2024</span>
                                                         <span class="mx-2">|</span>
                                                         <span><i class="fas fa-eye"></i>
-                                                            8222 Kali</span>
+                                                            8567 Kali</span>
                                                     </div>
                                                     <a href="https://perkim.samarindakota.go.id/media-center/berita-pemkot/detail/e96cddb7-76a7-41e6-9e4c-5d4af622a31b"
                                                         class="btn btn-sm btn-primary mt-auto align-self-start">Baca
@@ -1056,16 +1253,16 @@
             <!-- Agenda -->
             <div class="row my-5 py-5">
                 <div class="col-lg-12 text-center mt-5">
-                    <h2 class="section-title" data-aos="fade-up">Agenda Hari Ini (29-07-2025)</h2>
+                    <h2 class="section-title" data-aos="fade-up">Agenda Hari Ini (01-08-2026)</h2>
                 </div>
 
                 <div class="col-12" data-aos="fade-up">
                     <div class="card">
                         <div class="card-body" id="agenda-container">
-                            <div class="text-center p-3">
-                                <p>Memuat agenda...</p>
-                            </div>
-                        </div>
+                                                            <div class="text-center p-3">
+                                    <h4 class="fw-bold">Tidak Ada Agenda Hari ini!</h4>
+                                </div>
+                                                    </div>
                     </div>
                 </div>
             </div>
@@ -1078,7 +1275,7 @@
                                     <div class="col-md-3 mt-2"
                          data-aos="fade-right" >
                         <div class="department-card">
-                            <img src="https://perkim.samarindakota.go.id/public/files/bidang/250608121054-4825cec2-8bb4-4dd5-a633-d6342251eb13.png" width="70px" alt="Icon">
+                            <img src="https://perkim.samarindakota.go.id/files/bidang/250608121054-4825cec2-8bb4-4dd5-a633-d6342251eb13.png" width="70px" alt="Icon">
                             <h5 class="fw-bold mt-3">Sekretariat</h5>
                             <a href="https://perkim.samarindakota.go.id/bidang/4825cec2-8bb4-4dd5-a633-d6342251eb13"
                                 class="btn btn-sm btn-outline-primary mt-4">Selengkapnya</a>
@@ -1087,7 +1284,7 @@
                                     <div class="col-md-3 mt-2"
                          data-aos="fade-up" >
                         <div class="department-card">
-                            <img src="https://perkim.samarindakota.go.id/public/files/bidang/250608121118-53bf8357-ab87-4378-ab50-33e75b653660.png" width="70px" alt="Icon">
+                            <img src="https://perkim.samarindakota.go.id/files/bidang/250608121118-53bf8357-ab87-4378-ab50-33e75b653660.png" width="70px" alt="Icon">
                             <h5 class="fw-bold mt-3">Perumahan</h5>
                             <a href="https://perkim.samarindakota.go.id/bidang/53bf8357-ab87-4378-ab50-33e75b653660"
                                 class="btn btn-sm btn-outline-primary mt-4">Selengkapnya</a>
@@ -1096,7 +1293,7 @@
                                     <div class="col-md-3 mt-2"
                          data-aos="fade-up" >
                         <div class="department-card">
-                            <img src="https://perkim.samarindakota.go.id/public/files/bidang/250608121136-e217730c-3096-4237-a06e-10957ac6a529.png" width="70px" alt="Icon">
+                            <img src="https://perkim.samarindakota.go.id/files/bidang/250608121136-e217730c-3096-4237-a06e-10957ac6a529.png" width="70px" alt="Icon">
                             <h5 class="fw-bold mt-3">Kawasan Permukiman</h5>
                             <a href="https://perkim.samarindakota.go.id/bidang/e217730c-3096-4237-a06e-10957ac6a529"
                                 class="btn btn-sm btn-outline-primary mt-4">Selengkapnya</a>
@@ -1105,7 +1302,7 @@
                                     <div class="col-md-3 mt-2"
                          data-aos="fade-left" >
                         <div class="department-card">
-                            <img src="https://perkim.samarindakota.go.id/public/files/bidang/250608121839-65c2902f-5290-487a-9ad8-363cd9c85234.png" width="70px" alt="Icon">
+                            <img src="https://perkim.samarindakota.go.id/files/bidang/250608121839-65c2902f-5290-487a-9ad8-363cd9c85234.png" width="70px" alt="Icon">
                             <h5 class="fw-bold mt-3">Prasarana, Sarana, Utilitas Umum</h5>
                             <a href="https://perkim.samarindakota.go.id/bidang/65c2902f-5290-487a-9ad8-363cd9c85234"
                                 class="btn btn-sm btn-outline-primary mt-4">Selengkapnya</a>
@@ -1114,31 +1311,28 @@
                             </div>
 
             <!-- Galeri -->
-            <div class="row my-5 py-5 position-relative">
-                <div style="top: 20%; z-index: 3;" class="position-absolute">
-                <img src="images/1.svg" alt="Dekorasi" class="svg-bg">
-            </div>
             <div class="row my-5 py-5">
                 <div class="col-12 text-center">
                     <h2 class="section-title" data-aos="fade-up">Galeri</h2>
                 </div>
                                     <div class="col-sm-12 col-md-6 col-lg-6"
                          data-aos="fade-right" >
-                        <img src="images/galeri1.png" class="img-fluid gallery-img" alt="Foto">
+                        <img src="https://perkim.samarindakota.go.id/files/galeri/260716111717-de0fa72f-e651-4f73-883e-1603f1128422.jpg" class="img-fluid gallery-img"
+                            alt="Foto">
                     </div>
                                     <div class="col-sm-12 col-md-6 col-lg-6"
                          data-aos="fade-left" >
-                        <img src="images/galeri2.png" class="img-fluid gallery-img"
+                        <img src="https://perkim.samarindakota.go.id/files/galeri/260716111707-239eaaa4-f958-458c-baef-3f8114b45e53.jpg" class="img-fluid gallery-img"
                             alt="Foto">
                     </div>
                                     <div class="col-sm-12 col-md-6 col-lg-6"
                          data-aos="fade-right" >
-                        <img src="images/galeri3.png" class="img-fluid gallery-img"
+                        <img src="https://perkim.samarindakota.go.id/files/galeri/260716111658-dca383ca-b147-4bc4-a4aa-cc3fd729b5cb.jpg" class="img-fluid gallery-img"
                             alt="Foto">
                     </div>
                                     <div class="col-sm-12 col-md-6 col-lg-6"
                          data-aos="fade-left" >
-                        <img src="images/galeri4.png" class="img-fluid gallery-img"
+                        <img src="https://perkim.samarindakota.go.id/files/galeri/260716111643-7746cbd6-734c-4c8d-bc82-3feaf3d890fd.jpg" class="img-fluid gallery-img"
                             alt="Foto">
                     </div>
                 
@@ -1149,6 +1343,16 @@
             </div>
         </div>
     </section>
+
+    <!-- Floating Sirubah -->
+    <div class="floating-ad animate-slide-in">
+        <span class="close-btn" id="closeAd">&times;</span>
+        <div class="ad-content">
+            <img class="ad-logo drop-shadow" src="https://perkim.samarindakota.go.id/sirubah/img/sirubah5.png"
+                alt="SIRUBAH">
+            <a href="/sirubah" target="_blank" class="ad-link">BUKA SIRUBAH</a>
+        </div>
+    </div>
 
     <!-- Modal untuk gambar galeri -->
     <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
@@ -1172,65 +1376,78 @@
     <footer>
     <div class="container">
         <div class="row">
-            <div class="col-md-4 mb-4 mb-md-0">
-                <h5 class="footer-title">Dinas Perumahan dan Kawasan Permukiman Kota Samarinda</h5>
-                <p>Jl. H. Achmad Amins, Kel. Gn. Lingai, Kec. Sungai Pinang, Kota Samarinda, Kalimantan Timur 75117</p>
+                            <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Dinas Perumahan dan Kawasan Permukiman Kota Samarinda</h5>
+                    <p>Jl. H. Achmad Amins, Kel. Gn. Lingai, Kec. Sungai Pinang, Kota Samarinda, Kalimantan Timur 75117</p>
 
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.690588561225!2d117.1756026154198!3d-0.4584708354142511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df5d61cc0dd9b0f%3A0x21968ed6cd7bacca!2sdinas+perumahan+dan+pemukiman+kota+samarinda!5e0!3m2!1sen!2sid!4v1552005671923" frameborder="0" scrolling="no" width="95%" height="150"
-                    style="border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);">
-                </iframe>
-            </div>
-            <div class="col-md-4 mb-4 mb-md-0">
-                <h5 class="footer-title">Jam Pelayanan</h5>
-                <p>
-                    <p>Senin - Kamis: 08:00 - 16:00 WITA<br>Jumat: 08:00 - 15:00 WITA<br>Sabtu - Minggu: Libur</p>
-                </p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.690588561225!2d117.1756026154198!3d-0.4584708354142511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df5d61cc0dd9b0f%3A0x21968ed6cd7bacca!2sdinas+perumahan+dan+pemukiman+kota+samarinda!5e0!3m2!1sen!2sid!4v1552005671923" width="100%" height="150"
+                        style="border:0; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Jam Pelayanan</h5>
+                    <p>
+                        <p>Senin - Kamis: 08:00 - 16:00 WITA<br>Jumat: 08:00 - 15:00 WITA<br>Sabtu - Minggu: Libur</p>
+                    </p>
 
-                <h5 class="footer-title mt-5">Media Sosial</h5>
-                <div class="social-media">
-                                            <a href="https://www.facebook.com/profile.php?id=100016214552651" target="_blank"><img
-                                src="https://perkim.samarindakota.go.id/public/files/kontak/250621015807-7b4fab7e-6aa5-49e3-811f-73864d1fb253.svg" alt="Facebook"
-                                title="Facebook"></a>
-                                            <a href="https://www.instagram.com/disperkim_smr" target="_blank"><img
-                                src="https://perkim.samarindakota.go.id/public/files/kontak/250621015709-927964e2-9963-4256-a19d-ba6f12cbd5b1.svg" alt="Instagram"
-                                title="Instagram"></a>
-                                            <a href="https://api.whatsapp.com/send?phone=628115555656" target="_blank"><img
-                                src="https://perkim.samarindakota.go.id/public/files/kontak/250621023227-cf23f55b-6cc1-41ef-9136-a284c80950ba.svg" alt="Whatsapp"
-                                title="Whatsapp"></a>
-                                            <a href="https://twitter.com/DisperkimSmr" target="_blank"><img
-                                src="https://perkim.samarindakota.go.id/public/files/kontak/250621015911-1d073e1e-64d8-483c-b039-9136183f2eb7.svg" alt="X"
-                                title="X"></a>
-                                            <a href="https://www.youtube.com/channel/UCMxPVKFq2X03pMpMTwJkqig" target="_blank"><img
-                                src="https://perkim.samarindakota.go.id/public/files/kontak/250621015833-80271a17-d261-493d-b547-bfd3f2ec94de.svg" alt="Youtube"
-                                title="Youtube"></a>
-                                    </div>
-            </div>
-            <div class="col-md-4">
-                <h5 class="footer-title">Link Terkait</h5>
-                <div class="footer-links">
-                                            <a href="http://krs.perumahan.pu.go.id" target="_blank"><i class="fa fa-globe"></i>
-                            Klinik Rumah Swadaya</a>
-                                            <a href="https://www.lapor.go.id/instansi/pemerintah-kota-samarinda" target="_blank"><i class="fa fa-globe"></i>
-                            Lapor SP4N</a>
-                                            <a href="http://lpse.samarindakota.go.id/eproc4" target="_blank"><i class="fa fa-globe"></i>
-                            LPSE Samarinda</a>
-                                            <a href="http://112.samarindakota.go.id" target="_blank"><i class="fa fa-globe"></i>
-                            NPD 112</a>
-                                            <a href="https://ppid.samarindakota.go.id/ppid-pembantu/dinas/dinas-perumahan-dan-pemukiman" target="_blank"><i class="fa fa-globe"></i>
-                            PPID Samarinda</a>
-                                            <a href="https://santer.app" target="_blank"><i class="fa fa-globe"></i>
-                            SANTER</a>
-                                            <a href="https://sirup.lkpp.go.id/sirup/ro/penyedia/satker/102225" target="_blank"><i class="fa fa-globe"></i>
-                            SIRUP</a>
-                                    </div>
-            </div>
-        </div>
+                    <h5 class="footer-title mt-5">Media Sosial</h5>
+                    <div class="social-media">
+                                                    <a href="https://www.facebook.com/profile.php?id=100016214552651" target="_blank"><img
+                                    src="https://perkim.samarindakota.go.id/files/kontak/250621015807-7b4fab7e-6aa5-49e3-811f-73864d1fb253.svg" alt="Facebook"
+                                    title="Facebook"></a>
+                                                    <a href="https://www.instagram.com/disperkim.samarinda/" target="_blank"><img
+                                    src="https://perkim.samarindakota.go.id/files/kontak/250621015709-927964e2-9963-4256-a19d-ba6f12cbd5b1.svg" alt="Instagram"
+                                    title="Instagram"></a>
+                                                    <a href="https://www.tiktok.com/@disperkimsamarind" target="_blank"><img
+                                    src="https://perkim.samarindakota.go.id/files/kontak/250731122135-94cb75ad-1668-475e-85a1-31164e3fa7c6.svg" alt="TikTok"
+                                    title="TikTok"></a>
+                                                    <a href="https://api.whatsapp.com/send?phone=628115555656" target="_blank"><img
+                                    src="https://perkim.samarindakota.go.id/files/kontak/250621023227-cf23f55b-6cc1-41ef-9136-a284c80950ba.svg" alt="Whatsapp"
+                                    title="Whatsapp"></a>
+                                                    <a href="https://twitter.com/DisperkimSmr" target="_blank"><img
+                                    src="https://perkim.samarindakota.go.id/files/kontak/250621015911-1d073e1e-64d8-483c-b039-9136183f2eb7.svg" alt="X"
+                                    title="X"></a>
+                                                    <a href="https://www.youtube.com/channel/UCMxPVKFq2X03pMpMTwJkqig" target="_blank"><img
+                                    src="https://perkim.samarindakota.go.id/files/kontak/250621015833-80271a17-d261-493d-b547-bfd3f2ec94de.svg" alt="Youtube"
+                                    title="Youtube"></a>
+                                            </div>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="footer-title">Link Terkait</h5>
+                    <div class="footer-links">
+                                                    <a href="https://casn.komdigi.go.id" target="_blank"><i class="fa fa-globe"></i>
+                                CASN Komdigi</a>
+                                                    <a href="https://krs.perumahan.pu.go.id/" target="_blank"><i class="fa fa-globe"></i>
+                                Klinik Rumah Swadaya</a>
+                                                    <a href="https://www.lapor.go.id/instansi/pemerintah-kota-samarinda" target="_blank"><i class="fa fa-globe"></i>
+                                Lapor SP4N</a>
+                                                    <a href="http://lpse.samarindakota.go.id/eproc4" target="_blank"><i class="fa fa-globe"></i>
+                                LPSE Samarinda</a>
+                                                    <a href="http://112.samarindakota.go.id" target="_blank"><i class="fa fa-globe"></i>
+                                NPD 112</a>
+                                                    <a href="https://ppid.samarindakota.go.id/ppid-pembantu/dinas/dinas-perumahan-dan-pemukiman" target="_blank"><i class="fa fa-globe"></i>
+                                PPID Samarinda</a>
+                                                    <a href="https://santer.app" target="_blank"><i class="fa fa-globe"></i>
+                                SANTER</a>
+                                                    <a href="https://sirup.lkpp.go.id/sirup/ro/penyedia/satker/102225" target="_blank"><i class="fa fa-globe"></i>
+                                SIRUP</a>
+                                            </div>
+                </div>
+                    </div>
+
         <div class="row footer-bottom">
             <div class="col-md-6">
-                <p class="mb-0">&copy; 2025 Dinas Perumahan dan Kawasan Permukiman Kota Samarinda</p>
+                <p class="mb-0">&copy; 2026 Dinas Perumahan dan Kawasan Permukiman Kota Samarinda</p>
             </div>
             <div class="col-md-6 text-md-end">
                 <p class="mb-0">Powered by Tim IT Disperkim</p>
+            </div>
+        </div>
+        <div class="row justify-content-center mt-2 mb-0">
+            <div class="col-md-12">
+                <p class="mb-0"><a href="https://perkim.samarindakota.go.id/kebijakan-privasi" class="text-light">Kebijakan Privasi</a>
+                </p>
             </div>
         </div>
     </div>
@@ -1238,32 +1455,33 @@
 
     <!-- Scripts -->
     <!-- Bootstrap -->
-<script src="https://perkim.samarindakota.go.id/public/js/bootstrap5.2.3/bootstrap.bundle.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/bootstrap5.2.3/bootstrap.bundle.min.js"></script>
 <!-- AOS -->
-<script src="https://perkim.samarindakota.go.id/public/js/aos/aos.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/aos/aos.js"></script>
 <!-- Jquery -->
-<script src="https://perkim.samarindakota.go.id/public/js/jquery/jquery.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/jquery/jquery.min.js"></script>
 <!-- Slick -->
-<script src="https://perkim.samarindakota.go.id/public/js/slick/slick.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/slick/slick.min.js"></script>
 <!-- FancyBox -->
-<script src="https://perkim.samarindakota.go.id/public/js/fancybox/fancybox.umd.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/fancybox/fancybox.umd.js"></script>
 <!-- DataTables -->
-<script src="https://perkim.samarindakota.go.id/public/js/datatables/datatables.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/datatables/datatables.min.js"></script>
 <!-- FullCalendar -->
-<script src="https://perkim.samarindakota.go.id/public/js/fullcalendar/main.min.js"></script>
-<script src="https://perkim.samarindakota.go.id/public/js/fullcalendar/id.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/fullcalendar/main.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/fullcalendar/id.min.js"></script>
 <!-- Notiflix -->
-<script src="https://perkim.samarindakota.go.id/public/js/notiflix/notiflix.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/notiflix/notiflix.min.js"></script>
 <!-- Axios -->
-<script src="https://perkim.samarindakota.go.id/public/js/axios/axios.min.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/axios/axios.min.js"></script>
+<!-- Pooper JS -->
+<script src="https://perkim.samarindakota.go.id/js/pooper.js/popper.min.js"></script>
 <!-- Global -->
-<script src="https://perkim.samarindakota.go.id/public/js/custom/user/global.js"></script>
+<script src="https://perkim.samarindakota.go.id/js/custom/user/global.js"></script>
 <!-- Userway -->
 <script>
     (function(d) {
         var s = d.createElement("script");
         s.setAttribute("data-account", "W04bnBA80V");
-        s.setAttribute("data-color", "#ff0000");
         s.setAttribute("src", "https://cdn.userway.org/widget.js");
         (d.body || d.head).appendChild(s);
     })(document);
@@ -1297,7 +1515,7 @@
 </script>
 <!-- Audio -->
 <script type="text/javascript">
-    window.audioBaseUrl = "https://perkim.samarindakota.go.id/public/audio";
+    window.audioBaseUrl = "https://perkim.samarindakota.go.id/audio";
 
     const audioFiles = {
         disperkim: 'disperkim.mp3',
@@ -1320,6 +1538,7 @@
         dasar_hukum: 'dasar_hukum.mp3',
         maklumat_pelayanan_informasi: 'maklumat_pelayanan_informasi.mp3',
         waktu_pelayanan: 'waktu_pelayanan.mp3',
+        ppid_disperkim_samarinda_mobile: 'ppid_disperkim_samarinda_mobile.mp3',
         layanan_informasi: 'layanan_informasi.mp3',
         sop_permohonan: 'sop_permohonan_informasi.mp3',
         sop_pendokumentasian: 'sop_pendokumentasian_dan_penyimpanan.mp3',
@@ -1353,6 +1572,13 @@
         bsps_provinsi: 'bsps_provinsi.mp3',
         pelayanan: 'pelayanan.mp3',
         kawasan_permukiman: 'kawasan_permukiman.mp3',
+        sop_uji_konsekuensi: 'sop_uji_konsekuensi.mp3',
+        sop_pengajuan_keberatan: 'sop_pengajuan_keberatan.mp3',
+        struktur_organisasi_ppid: 'struktur_organisasi_ppid.mp3',
+        struktur_organisasi_dinas: 'struktur_organisasi_dinas.mp3',
+        kontak_kami: 'kontak_kami.mp3',
+        ruang_lingkup: 'ruang_lingkup.mp3',
+        sejarah: 'sejarah.mp3',
     };
 
     function setupAudioHover(elementId) {
@@ -1382,47 +1608,6 @@
                 }, 100);
             });
         });
-
-        const agendaContainer = document.getElementById('agenda-container');
-
-        axios.get('https://perkim.samarindakota.go.id/agenda_api/api/agenda_hari_ini')
-            .then(response => {
-                const data = response.data['data_agenda'];
-                renderAgenda(data);
-            })
-            .catch(error => {
-                console.error('Error:', error);
-                agendaContainer.innerHTML = `
-                <div class="text-center p-3">
-                    <h4 class="fw-bold text-danger">Gagal memuat agenda!</h4>
-                    <p>${error.message}</p>
-                </div>
-            `;
-            });
-
-        function renderAgenda(data) {
-            if (data.length === 0) {
-                agendaContainer.innerHTML = `
-                <div class="text-center p-3">
-                    <h4 class="fw-bold">Tidak Ada Agenda Hari ini!</h4>
-                </div>
-            `;
-            } else {
-                let html = '';
-                data.forEach(agenda => {
-                    html += `
-                    <div class="agenda-item">
-                        <h4 class="fw-bold">${agenda.deskripsi_agenda}</h4>
-                        <p class="text-primary mb-1"><i class="far fa-clock me-1"></i>
-                            ${agenda.waktu_agenda} WITA </p>
-                        <p class="mb-0">Di ${agenda.tmpt_agenda}, dihadiri oleh
-                            ${agenda.keterangan}</p>
-                    </div>
-                `;
-                });
-                agendaContainer.innerHTML = html;
-            }
-        }
     });
 
     const tag = document.createElement('script');
@@ -1432,7 +1617,7 @@
     firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
     let num_video = 0;
-    const video = [{"embed_video":"30JG7B21Gws"},{"embed_video":"kP2umBYdnwc"}];
+    const video = [{"embed_video":"30JG7B21Gws"},{"embed_video":"kP2umBYdnwc"},{"embed_video":"CeBNVXGA0Yc"},{"embed_video":"JdVwnaqrPz8"},{"embed_video":"SmLkkBRyce4"},{"embed_video":"05OLskDGyNg"},{"embed_video":"kFvRj9Ff15k"},{"embed_video":"1eiZDmLCi4g"},{"embed_video":"zBwZv1doVXE"}];
 
     let player;
 
@@ -1478,6 +1663,25 @@
             player.loadVideoById(video[num_video].embed_video);
         }
     }
+
+    document.addEventListener("DOMContentLoaded", function() {
+        const closeBtn = document.getElementById("closeAd");
+        const floatingAd = document.querySelector(".floating-ad");
+
+        // Tutup floating ketika tombol close diklik
+        closeBtn.addEventListener("click", function() {
+            floatingAd.style.opacity = "0";
+            floatingAd.style.transform = "translateY(50px)";
+            setTimeout(() => {
+                floatingAd.style.display = "none";
+            }, 300);
+        });
+
+        // Tampilkan floating setelah 3 detik
+        setTimeout(() => {
+            floatingAd.classList.add("animate-slide-in");
+        }, 3000);
+    });
 </script>
 
 </body>
