@@ -4,6 +4,8 @@ Selamat datang di repositori web **Dinas Perumahan dan Kawasan Permukiman Kota S
 
 Repositori ini ditujukan sebagai **Tugas Praktik Kerja Lapangan (PKL)** untuk memodifikasi dan memperbarui tampilan antarmuka (UI) web beranda agar bernuansa peringatan **Hari Ulang Tahun Republik Indonesia ke-81 (HUT RI ke-81)**.
 
+> 📅 **Batas Waktu Pengumpulan (Deadline)**: **14 Agustus 2026**
+
 ---
 
 ## 🎯 Tujuan Tugas
@@ -28,6 +30,7 @@ Sebelum melakukan clone repositori, pastikan aplikasi berikut sudah terinstal di
 4. *(Opsional)* **Web Server Lokal**:
    - **[WAMP Server](https://www.wampserver.com/)**: Folder web root berada di `C:\wamp64\www\`
    - **[XAMPP](https://www.apachefriends.org/)**: Folder web root berada di `C:\xampp\htdocs\`
+   - **[Laragon](https://laragon.org/)**: Folder web root berada di `C:\laragon\www\`
    - Atau ekstensi **Live Server** di VS Code.
 
 ---
@@ -49,6 +52,12 @@ Sebelum melakukan clone repositori, pastikan aplikasi berikut sudah terinstal di
      git clone https://github.com/lyntom/perkim_17an.git
      ```
 
+   - **Jika menggunakan Laragon**:
+     ```bash
+     cd C:/laragon/www
+     git clone https://github.com/lyntom/perkim_17an.git
+     ```
+
 2. **Masuk ke Directory Proyek**:
    ```bash
    cd perkim_17an
@@ -60,6 +69,8 @@ Sebelum melakukan clone repositori, pastikan aplikasi berikut sudah terinstal di
      `http://localhost/perkim_17an/index.html`
    - **Metode XAMPP**: Jalankan Apache pada XAMPP Control Panel, buka browser dan akses URL:
      `http://localhost/perkim_17an/index.html`
+   - **Metode Laragon**: Jalankan Laragon (*Start All*), buka browser dan akses URL:
+     `http://localhost/perkim_17an/index.html` atau `http://perkim_17an.test/index.html`
 
 4. **Menyimpan & Mengirim Perubahan (Commit & Push)**:
    Setelah selesai melakukan modifikasi kode dan aset, ikuti langkah-langkah berikut untuk menyimpan dan mengirim (*push*) hasil pekerjaan ke repositori GitHub:
@@ -116,6 +127,10 @@ Kalian dipersilakan menganalisis dan menentukan sendiri elemen/komponen mana saj
 ### 5. **Penggunaan Custom JavaScript (JS)**
 - Jika diperlukan logika interaktif, fungsi khusus, atau animasi JavaScript kustom tambahan, kalian diperbolehkan membuat file JavaScript kustom.
 - File JavaScript tersebut wajib diletakkan di dalam folder **`js/`** (misalnya `js/animasi17an.js` atau `js/interaktif.js`) dan dihubungkan pada file [`index.html`](index.html) menggunakan tag `<\script src="js/..."></>`.
+
+### 6. **Batas Waktu Pengumpulan (Deadline)**
+- **Deadline**: **14 Agustus 2026**
+- Seluruh perubahan kode, komit (*commit*), dan pengiriman (*push*) ke repositori GitHub wajib diselesaikan paling lambat pada **14 Agustus 2026**.
 
 ---
 
