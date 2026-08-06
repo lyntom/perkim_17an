@@ -25,6 +25,9 @@
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/beranda.css">
 
+    <!-- File JS -->
+     <script src="js/countdown.js"></script>
+
     <!-- Slick -->
     <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/slick/slick.css">
     <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/slick/slick-theme.css">
@@ -49,14 +52,16 @@
 </head>
 
 <body>
+    <!-- Marquee -->
+    <div class="marquee">
+      <div class="marquee-content">
+        SELAMAT HARI KEMERDEKAAN INDONESIA YANG KE-81 TAHUN / 17 AGUSTUS 1945 - 17 AGUSTUS 2026
+      </div>
+    </div>
 
-    <!-- 1. Letakkan Marquee di Sini (Di atas Navbar) -->
-    <marquee scrollamount="5" class="bg-light py-1 border-bottom">
-        * SELAMAT HARI KEMERDEKAAN INDONESIA YANG KE-81 TAHUN / 17 AGUSTUS 1945 - 17 AGUSTUS 2026 *
-    </marquee>
-
-    <nav class="navbar navbar-expand-xl navbar-light fixed-top" style="top: 30px;">
-        <div class="container-fluid me-2 ms-2">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl navbar-light fixed-top">
+    <div class="container-fluid me-2 ms-2">
         <a class="navbar-brand d-none d-md-flex" href="https://perkim.samarindakota.go.id" id="disperkim">
             <img src="https://perkim.samarindakota.go.id/files/250616111725-favicon.png" alt="Logo" width="50px">
             <span class="mt-1">Disperkim Samarinda</span>
@@ -419,40 +424,32 @@
         <img src="images/gedung_samping_17.jpg" class="d-block w-100 carousel-img" alt="Banner 1">
         
         <div class="carousel-caption d-none d-md-block text-center" style="top: 50%; transform: translateY(-50%); bottom: auto; left: 10%; right: 10%; background: none;">
-    <h1 class="fw-bold text-white m-0 p-0" style="font-size: 2.5rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.9);">
+    <h1 class="fw-bold">
         SELAMAT HARI KEMERDEKAAN
+        INDONESIA YANG <span class="text-emas">KE-81 TH</span>
     </h1>
-    <h1 class="fw-bold m-0 p-0 mt-2" style="color: #ffc107; font-size: 3.5rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.9); line-height: 1.1;">
-        INDONESIA YANG KE-81 TAHUN
-    </h1>
-    <p class="text-white mt-3" style="font-size: 1.3rem; text-shadow: 1px 1px 6px rgba(0,0,0,0.9);">
-                                DINAS PERUMAHAN DAN KAWASAN PERMUKIMAN
-                            </p>
+            <!-- Countdown Timer -->
+            <div class="countdown">
+          <div class="time-box">
+            <span id="days">00</span>
+            <small>Hari</small>
+          </div>
+          <div class="time-box">
+            <span id="hours">00</span>
+            <small>Jam</small>
+          </div>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <small>Menit</small>
+          </div>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <small>Detik</small>
+          </div>
+        </div>
 
-                            <div class="countdown">
-        <div class="time-box";
-        <span id="days">00</span>
-        <small>Hari</small>
-    </div>
-        <div class="time-box">
-        <span id="hours">00</span>
-        <smal1>Jam</small>
-    </div>
-        <div class="time-box'
-        <span id="minutes">00</span>
-        <smal1>Menit</small>
-    </div>
-        <div class="time-box">
-        <span id="seconds">00</span>
-        <small>Detik</small>
-    </div>
-</div>
+                <p id="countdown-message"></p>
 
-        <p id="countdown-message"></p>
-        
-        <a href="#" class="overlay-button">selengkapnya</a>
-    </div>
-</div>
                             </div>
                         </div>
                             <div class="carousel-item ">
@@ -1415,12 +1412,11 @@
             </div>
         </div>
     </div>
-    <div class="row mt-3">
-        <div class="col-12 text-center">
-            <marquee scrollamount="5" class="text-dark">
-            * SELAMAT HARI KEMERDEKAAN INDONESIA YANG KE-81 TAHUN / 17 AGUSTUS 1945 - 17 AGUSTUS 2026 *
-            </marquee>
-        </div>
+    <!-- Marquee -->
+    <div class="marquee">
+      <div class="marquee-content">
+        SELAMAT HARI KEMERDEKAAN INDONESIA YANG KE-81 TAHUN / 17 AGUSTUS 1945 - 17 AGUSTUS 2026
+      </div>
     </div>
 
     <!-- Footer -->
