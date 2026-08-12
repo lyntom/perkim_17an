@@ -464,20 +464,35 @@
 }
 
 .news-meta {
-  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  font-size: 0.82rem;
   color: #6c757d;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.news-meta > span {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
 }
 
 .news-meta .mx-2 {
   color: rgba(0, 0, 0, 0.18);
   font-weight: 300;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
 }
 
 .news-meta i {
-  margin-right: 5px;
+  margin-right: 4px;
   color: var(--primary-color);
-  opacity: 0.75;
+  opacity: 0.85;
 }
 .konten-utama-section .btn-primary {
   border-radius: 50px;
