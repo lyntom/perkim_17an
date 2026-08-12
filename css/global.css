@@ -58,7 +58,7 @@ body {
 }
 
 .navbar>.container-fluid {
-    position: relative;
+    position: static;
     z-index: 1;
 }
 
@@ -97,33 +97,20 @@ body {
 }
 
 .nav-link {
-    font-weight: 500;
-    margin: 0 10px;
+    font-weight: 600;
+    margin: 0 5px;
     position: relative;
-    color: var(--primary-color) !important;
+    color: var(--merah-tua) !important;
+    -webkit-text-fill-color: var(--merah-tua) !important;
+    white-space: nowrap;
+    transition: all 0.3s ease;
 }
 
-@media (min-width: 992px) {
-    .navbar-nav {
-        background: linear-gradient(90deg,
-                var(--primary-color) 0%,
-                var(--primary-color) 46%,
-                #C4161C 62%,
-                #ffffff 78%,
-                #ffffff 100%);
-        -webkit-background-clip: text;
-        background-clip: text;
-    }
-
-    .navbar-nav>.nav-item>.nav-link {
-        -webkit-text-fill-color: transparent;
-        color: transparent !important;
-    }
-
-    .navbar-nav>.nav-item>.nav-link.pelayanan-box {
-        -webkit-text-fill-color: var(--primary-color);
-        color: var(--primary-color) !important;
-    }
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.show {
+    color: var(--primary-color) !important;
+    -webkit-text-fill-color: var(--primary-color) !important;
 }
 
 .nav-link::after {
@@ -137,10 +124,7 @@ body {
     transition: width 0.3s ease;
 }
 
-.nav-link:hover::after {
-    width: 100%;
-}
-
+.nav-link:hover::after,
 .nav-link.active::after {
     width: 100%;
 }
@@ -153,7 +137,7 @@ body {
     display: inline-block;
     padding: 8px 20px;
     border-radius: 8px;
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: rgba(255, 255, 255, 0.95);
     color: var(--primary-color) !important;
     font-weight: 600;
     transition: all 0.3s ease;
@@ -173,14 +157,27 @@ body {
 
 /* Penyesuaian untuk mobile */
 @media (max-width: 991px) {
+    .navbar-collapse {
+        background: #ffffff;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        margin-top: 10px;
+    }
+
+    .navbar-nav .nav-link {
+        color: var(--primary-color) !important;
+    }
+
     .nav-item-pelayanan {
         margin-left: 0;
-        margin-top: 5px;
+        margin-top: 10px;
     }
 
     .pelayanan-box {
         display: inline-block;
-        width: auto;
+        width: 100%;
+        text-align: center;
         margin: 5px 0;
     }
 }
@@ -417,16 +414,40 @@ footer::before {
 }
 
 .dropdown-menu-mega {
-    width: 100%;
+    position: absolute;
+    top: 100%;
     left: 0;
     right: 0;
-    padding: 20px;
-    margin-top: 10px;
-    border-radius: 0 0 15px 15px;
+    width: 100%;
+    padding: 20px 0;
+    margin-top: 0;
+    border-radius: 0 0 16px 16px;
     border: none;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    background: white;
-    border-top: 5px solid var(--primary-color);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+    border-top: 4px solid var(--primary-color);
+    max-height: calc(100vh - 130px) !important;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+}
+
+/* Scrollbar styling jelas & mudah di-scroll */
+.dropdown-menu-mega::-webkit-scrollbar {
+    width: 8px;
+}
+
+.dropdown-menu-mega::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.dropdown-menu-mega::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+.dropdown-menu-mega::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary-color);
 }
 
 .dropdown-mega>.dropdown-toggle::after {
@@ -436,49 +457,79 @@ footer::before {
 .mega-menu-content {
     max-width: 1200px;
     margin: 0 auto;
+    padding: 0 20px;
 }
 
 .mega-menu-title {
     font-weight: 600;
     color: var(--primary-color);
     border-bottom: 2px solid var(--primary-color);
-    padding-bottom: 10px;
-    margin-bottom: 15px;
-    font-size: 1.1rem;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
 }
 
 .mega-menu-list {
     list-style: none;
     padding: 0;
+    margin: 0;
+}
+
+/* Grid layout multi-kolom rapi untuk item mega menu agar tidak menyisakan ruang kosong besar */
+.mega-menu-col .mega-menu-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 6px 14px;
 }
 
 .mega-menu-list li {
-    margin-bottom: 8px;
+    margin-bottom: 0;
 }
 
 .mega-menu-list a {
     color: var(--dark-color);
     text-decoration: none;
-    transition: all 0.3s ease;
-    display: block;
-    padding: 5px 0;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 8px;
+    background: #f8f9fa;
+    border: 1px solid #edf2f7;
+    font-weight: 500;
+    font-size: 0.9rem;
 }
 
 .mega-menu-list a:hover {
     color: var(--primary-color);
-    background-color: var(--pink-muda);
-    padding-left: 5px;
+    background-color: var(--pink-lembut);
+    border-color: var(--pink-muda);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(237, 28, 36, 0.1);
 }
 
 .mega-menu-list a i {
     margin-right: 8px;
     color: var(--primary-color);
-    width: 20px;
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    background: rgba(237, 28, 36, 0.1);
+    border-radius: 50%;
     text-align: center;
+    font-size: 0.7rem;
+    flex-shrink: 0;
+    transition: all 0.25s ease;
+}
+
+.mega-menu-list a:hover i {
+    transform: translateX(3px);
+    background: var(--primary-color);
+    color: white;
 }
 
 .mega-menu-col {
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 
 /* Responsive */
@@ -574,10 +625,6 @@ footer::before {
         .dropdown-mega.show .dropdown-menu-mega {
             display: block;
         }
-    }
-
-    .dropdown-menu-mega {
-        overflow: visible !important;
     }
 
     .mega-menu-mobile-header {

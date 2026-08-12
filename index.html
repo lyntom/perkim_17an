@@ -6,7 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta http-equiv="Content-Security-Policy"
-        content="script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://www.youtube.com https://s.ytimg.com https://*.userway.org;
+        content="default-src 'self' https://perkim.samarindakota.go.id https://*.userway.org;
+               script-src 'self' 'unsafe-inline' 'unsafe-eval' https://perkim.samarindakota.go.id https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.youtube.com https://s.ytimg.com https://*.userway.org https://www.googletagmanager.com;
+               style-src 'self' 'unsafe-inline' https://perkim.samarindakota.go.id https://fonts.googleapis.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com;
+               font-src 'self' https://perkim.samarindakota.go.id https://fonts.gstatic.com https://cdnjs.cloudflare.com data:;
+               img-src 'self' data: https:;
+               media-src 'self' https://perkim.samarindakota.go.id;
+               connect-src 'self' https://perkim.samarindakota.go.id https://www.google-analytics.com https://*.userway.org https://www.googletagmanager.com;
                frame-src https://www.youtube.com https://www.google.com https://maps.google.com https://*.userway.org https://drive.google.com https://docs.google.com;">
     <title>    Beranda
  | Disperkim Samarinda</title>
@@ -16,6 +22,7 @@
     <!-- Bootstrap -->
     <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/bootstrap5.2.3/bootstrap.min.css">
     <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/fontawesome/css/fontawesome.min.css">
     <!-- AOS -->
@@ -26,7 +33,7 @@
     <link rel="stylesheet" href="css/beranda.css">
 
     <!-- File JS -->
-     <script src="js/countdown.js"></script>
+     <script src="js/countdown.js" defer></script>
 
     <!-- Slick -->
     <link rel="stylesheet" href="https://perkim.samarindakota.go.id/css/slick/slick.css">
@@ -87,6 +94,7 @@
                         <div class="container mega-menu-content">
                             <div class="row">
                                 <div class="col-12 mega-menu-col">
+                                    <h5 class="mega-menu-title"><i class="fas fa-id-card me-2"></i>Profil Dinas</h5>
                                     <ul class="mega-menu-list">
                                         <li><a href="https://perkim.samarindakota.go.id/profil/sejarah" id="sejarah"><i
                                                     class="fas fa-chevron-right"></i> Sejarah</a>
@@ -122,6 +130,7 @@
                         <div class="container mega-menu-content">
                             <div class="row">
                                 <div class="col-12 mega-menu-col">
+                                    <h5 class="mega-menu-title"><i class="fas fa-sitemap me-2"></i>Bidang Disperkim</h5>
                                     <ul class="mega-menu-list">
                                                                                     <li>
                                                 <a href="https://perkim.samarindakota.go.id/bidang/4825cec2-8bb4-4dd5-a633-d6342251eb13"
@@ -331,6 +340,7 @@
                         <div class="container mega-menu-content">
                             <div class="row">
                                 <div class="col-12 mega-menu-col">
+                                    <h5 class="mega-menu-title"><i class="fas fa-newspaper me-2"></i>Media Center & Informasi</h5>
                                     <ul class="mega-menu-list">
                                         <li><a href="https://perkim.samarindakota.go.id/media-center/agenda" id="agenda"><i
                                                     class="fas fa-chevron-right"></i> Agenda</a>
@@ -371,6 +381,7 @@
                         <div class="container mega-menu-content">
                             <div class="row">
                                 <div class="col-12 mega-menu-col">
+                                    <h5 class="mega-menu-title"><i class="fas fa-tasks me-2"></i>Program Unggulan</h5>
                                     <ul class="mega-menu-list">
                                         <li><a href="https://perkim.samarindakota.go.id/program/artikel-playground" id="playground"><i
                                                     class="fas fa-chevron-right"></i> 1 Kecamatan 1
@@ -1387,9 +1398,9 @@
     <div class="floating-ad animate-slide-in">
         <span class="close-btn" id="closeAd">&times;</span>
         <div class="ad-content">
-            <img class="ad-logo drop-shadow" src="https://perkim.samarindakota.go.id/sirubah/img/sirubah5.png"
+            <img class="ad-logo drop-shadow" src="https://perkim.samarindakota.go.id/sirubah/sirubah.png"
                 alt="SIRUBAH">
-            <a href="/sirubah" target="_blank" class="ad-link">BUKA SIRUBAH</a>
+            <a href="https://perkim.samarindakota.go.id/sirubah" target="_blank" class="ad-link">BUKA SIRUBAH</a>
         </div>
     </div>
 
