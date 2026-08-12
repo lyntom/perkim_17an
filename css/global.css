@@ -45,14 +45,14 @@ body {
     position: absolute;
     top: 0;
     right: 0;
-    width: 30%;
+    width: 45%;
     height: 100%;
     background-image: url('../images/benderawave.png');
     background-size: cover;
     background-position: center right;
     background-repeat: no-repeat;
-    mix-blend-mode: soft-light;
-    opacity: 0.5;
+    mix-blend-mode: normal;
+    opacity: 0.4;
     pointer-events: none;
     z-index: 0;
 }
@@ -79,6 +79,7 @@ body {
     content: "HUT RI";
     display: inline-block;
     margin-left: 10px;
+    margin-right: 2px;
     font-size: 0.42em;
     font-weight: 800;
     letter-spacing: 0.06em;
@@ -91,7 +92,7 @@ body {
 .logo-hutri {
     height: 42px;
     width: auto;
-    margin-left: 6px;
+    margin-left: -8px;
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
     transform: translateY(-9px);
 }
@@ -127,6 +128,20 @@ body {
 .nav-link:hover::after,
 .nav-link.active::after {
     width: 100%;
+}
+
+/* Khusus Menu SKM Hover Teks & Garis Berwarna Putih (Layar Desktop & Tablet) */
+@media (min-width: 768px) {
+    #skm:hover,
+    #skm:focus,
+    #skm.show {
+        color: #ffffff !important;
+        -webkit-text-fill-color: #ffffff !important;
+    }
+
+    #skm::after {
+        background-color: #ffffff !important;
+    }
 }
 
 .nav-item-pelayanan {
@@ -315,6 +330,12 @@ footer::before {
     border-top: 1px solid rgba(255, 193, 7, 0.55);
     padding-top: 20px;
     margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+.footer-bottom a.hover-emas:hover {
+    color: var(--emas) !important;
+    text-decoration: underline !important;
 }
 
 /* Button */
@@ -406,6 +427,99 @@ footer::before {
     .section-title {
         font-size: 1.8rem;
     }
+}
+
+/* Compact Dropdown Card Styles (Opsi 1 & 2) */
+.dropdown-compact {
+    position: relative !important;
+}
+
+.dropdown-menu-compact {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(8px);
+    min-width: 320px;
+    max-width: 420px;
+    padding: 16px;
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.14);
+    background: #ffffff;
+    border-top: 4px solid var(--primary-color);
+    z-index: 1050;
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.25s ease;
+}
+
+@media (min-width: 992px) {
+    .dropdown-compact:hover .dropdown-menu-compact {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+.compact-menu-header {
+    font-weight: 600;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+    font-size: 1.02rem;
+}
+
+.compact-menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.compact-menu-list a {
+    color: var(--dark-color);
+    text-decoration: none;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    padding: 9px 14px;
+    border-radius: 8px;
+    background: #f8f9fa;
+    border: 1px solid #edf2f7;
+    font-weight: 500;
+    font-size: 0.92rem;
+    white-space: nowrap;
+}
+
+.compact-menu-list a:hover {
+    color: var(--primary-color);
+    background-color: var(--pink-lembut);
+    border-color: var(--pink-muda);
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(237, 28, 36, 0.1);
+}
+
+.compact-menu-list a i {
+    margin-right: 12px;
+    color: var(--primary-color);
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    background: rgba(237, 28, 36, 0.1);
+    border-radius: 50%;
+    text-align: center;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+    transition: all 0.25s ease;
+}
+
+.compact-menu-list a:hover i {
+    background: var(--primary-color);
+    color: white;
 }
 
 /* Mega Menu Styles */
@@ -532,63 +646,126 @@ footer::before {
     margin-bottom: 10px;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-    .hero-title {
-        font-size: 2rem;
+/* Responsive Mobile Navigation Fixes */
+@media (max-width: 991px) {
+    .navbar {
+        padding: 10px 0;
     }
-}
 
-/* Perbaikan untuk mobile scroll */
-@media (max-width: 1152px) {
-    .dropdown-menu-mega {
-        max-height: 70vh;
+    .navbar-brand {
+        font-size: 1.1rem;
+        display: flex;
+        align-items: center;
+        max-width: 75%;
+    }
+
+    .logo-disperkim {
+        height: 32px !important;
+    }
+
+    .logo-hutri {
+        height: 30px !important;
+    }
+
+    .navbar-collapse {
+        background: #ffffff;
+        padding: 15px;
+        border-radius: 14px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        margin-top: 12px;
+        max-height: 80vh;
         overflow-y: auto;
-        -webkit-overflow-scrolling: touch;
-        position: fixed;
-        left: 10px;
-        right: 10px;
-        top: auto;
-        margin-top: 5px;
-        width: auto !important;
+        border: 1px solid #edf2f7;
+    }
+
+    .navbar-nav {
+        gap: 6px;
+    }
+
+    .nav-link {
+        padding: 10px 14px !important;
+        margin: 0 !important;
+        border-radius: 8px;
+        color: var(--dark-color) !important;
+        -webkit-text-fill-color: var(--dark-color) !important;
+    }
+
+    .nav-link::after {
+        display: none !important;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus,
+    .nav-link.show {
+        background: var(--pink-lembut);
+        color: var(--primary-color) !important;
+        -webkit-text-fill-color: var(--primary-color) !important;
+    }
+
+    /* Compact Dropdown Card di Mobile */
+    .dropdown-menu-compact {
+        position: static !important;
+        transform: none !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+        box-shadow: none !important;
+        border: 1px solid #edf2f7 !important;
+        border-top: 3px solid var(--primary-color) !important;
+        border-radius: 10px !important;
+        margin-top: 6px !important;
+        margin-bottom: 8px !important;
+        padding: 12px !important;
+        display: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .dropdown-compact.show .dropdown-menu-compact,
+    .dropdown-menu-compact.show {
+        display: block !important;
+    }
+
+    /* Mega Dropdown di Mobile */
+    .dropdown-menu-mega {
+        position: static !important;
+        transform: none !important;
+        width: 100% !important;
+        max-height: none !important;
+        box-shadow: none !important;
+        border: 1px solid #edf2f7 !important;
+        border-top: 3px solid var(--primary-color) !important;
+        border-radius: 10px !important;
+        margin-top: 6px !important;
+        margin-bottom: 8px !important;
+        padding: 12px !important;
+        display: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .dropdown-mega.show .dropdown-menu-mega,
+    .dropdown-menu-mega.show {
+        display: block !important;
+    }
+
+    .mega-menu-col .mega-menu-list {
+        grid-template-columns: 1fr !important;
     }
 
     .mega-menu-content {
-        padding: 15px;
+        padding: 5px;
     }
 
-    .mega-menu-col {
-        margin-bottom: 20px;
+    .nav-item-pelayanan {
+        margin-top: 6px;
     }
 
-    /* Tombol tutup untuk mobile */
-    .mega-menu-mobile-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 10px 15px;
-        background: var(--primary-color);
-        color: white;
-        position: sticky;
-        top: 0;
-        z-index: 1;
-    }
-
-    .mega-menu-mobile-title {
-        font-weight: bold;
-        margin: 0;
-    }
-
-    .mega-menu-close-btn {
-        background: none;
-        border: none;
-        color: white;
-        font-size: 1.5rem;
-        line-height: 1;
+    .pelayanan-box {
+        text-align: center;
+        justify-content: center;
     }
 }
 
-/* Responsive Mega Menu */
 @media (min-width: 992px) {
 
     /* Menghilangkan panah dropdown */
@@ -611,24 +788,6 @@ footer::before {
         visibility: hidden;
         transform: translateY(10px);
         transition: all 0.3s ease;
-    }
-
-    /* Tetap pertahankan fungsi klik untuk mobile */
-    @media (max-width: 1152px) {
-        .dropdown-menu-mega {
-            display: none;
-            opacity: 1;
-            visibility: visible;
-            transform: none;
-        }
-
-        .dropdown-mega.show .dropdown-menu-mega {
-            display: block;
-        }
-    }
-
-    .mega-menu-mobile-header {
-        display: none;
     }
 }
 
