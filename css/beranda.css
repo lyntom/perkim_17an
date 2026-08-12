@@ -375,26 +375,43 @@
 
 /* Tab Artikel / Berita */
 .nav-tabs {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
   justify-content: center;
-  gap: 6px;
-  padding-bottom: 0;
+  gap: 10px;
+  padding-bottom: 14px;
 }
 
 .nav-tabs .nav-link {
   background: #ffffff;
   border: 2px solid var(--primary-color);
-  border-radius: 6px;
-  color: #111111;
+  border-radius: 8px;
+  color: var(--primary-color) !important;
+  -webkit-text-fill-color: var(--primary-color) !important;
   font-weight: 600;
-  padding: 6px 18px;
-  transition: all 0.25s ease;
+  padding: 8px 22px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-tabs .nav-link::after {
+  display: none !important;
 }
 
 .nav-tabs .nav-link:hover {
   background: var(--pink-muda);
   border-color: var(--primary-color);
-  color: #111111;
+  color: var(--primary-color) !important;
+  -webkit-text-fill-color: var(--primary-color) !important;
+  transform: translateY(-2px);
+}
+
+.nav-tabs .nav-link.active {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(237, 28, 36, 0.35);
+  transform: translateY(-2px);
 }
 
 .news-card {
